@@ -1,0 +1,5425 @@
+{
+  "version": "ifct2017",
+  "foods": [
+    {
+      "code": "C001",
+      "name": "Agathi leaves",
+      "group": "Green Leafy Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 295,
+      "proteinGPer100g": 8.01,
+      "carbsGPer100g": 5.21,
+      "fatGPer100g": 1.35
+    },
+    {
+      "code": "P001",
+      "name": "Allathi",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 406,
+      "proteinGPer100g": 21.77,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 0.98
+    },
+    {
+      "code": "H001",
+      "name": "Almond",
+      "group": "Nuts and Oil Seeds",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 2549,
+      "proteinGPer100g": 18.41,
+      "carbsGPer100g": 3.04,
+      "fatGPer100g": 58.49
+    },
+    {
+      "code": "P002",
+      "name": "Aluva",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 434,
+      "proteinGPer100g": 21.63,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 1.8
+    },
+    {
+      "code": "C002",
+      "name": "Amaranth leaves, green",
+      "group": "Green Leafy Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 128,
+      "proteinGPer100g": 3.29,
+      "carbsGPer100g": 2.28,
+      "fatGPer100g": 0.65
+    },
+    {
+      "code": "C004",
+      "name": "Amaranth leaves, red and green mix",
+      "group": "Green Leafy Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 132,
+      "proteinGPer100g": 3.09,
+      "carbsGPer100g": 2.87,
+      "fatGPer100g": 0.53
+    },
+    {
+      "code": "C003",
+      "name": "Amaranth leaves, red mix",
+      "group": "Green Leafy Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 140,
+      "proteinGPer100g": 3.93,
+      "carbsGPer100g": 2.37,
+      "fatGPer100g": 0.63
+    },
+    {
+      "code": "A001",
+      "name": "Amaranth seed, black",
+      "group": "Cereals and Millets",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1490,
+      "proteinGPer100g": 14.59,
+      "carbsGPer100g": 59.98,
+      "fatGPer100g": 5.74
+    },
+    {
+      "code": "A002",
+      "name": "Amaranth seed, pale brown",
+      "group": "Cereals and Millets",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1489,
+      "proteinGPer100g": 13.27,
+      "carbsGPer100g": 61.46,
+      "fatGPer100g": 5.56
+    },
+    {
+      "code": "C005",
+      "name": "Amaranth spinosus, leaves, green mix",
+      "group": "Green Leafy Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 110,
+      "proteinGPer100g": 3.54,
+      "carbsGPer100g": 1.61,
+      "fatGPer100g": 0.36
+    },
+    {
+      "code": "C006",
+      "name": "Amaranth spinosus, leaves, red and green mix",
+      "group": "Green Leafy Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 99,
+      "proteinGPer100g": 2.8,
+      "carbsGPer100g": 1.45,
+      "fatGPer100g": 0.34
+    },
+    {
+      "code": "P003",
+      "name": "Anchovy",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 367,
+      "proteinGPer100g": 19.88,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 0.78
+    },
+    {
+      "code": "E001",
+      "name": "Apple, big",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 261,
+      "proteinGPer100g": 0.29,
+      "carbsGPer100g": 13.11,
+      "fatGPer100g": 0.64
+    },
+    {
+      "code": "E002",
+      "name": "Apple, green",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 214,
+      "proteinGPer100g": 0.46,
+      "carbsGPer100g": 10.65,
+      "fatGPer100g": 0.5
+    },
+    {
+      "code": "E003",
+      "name": "Apple, small",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 267,
+      "proteinGPer100g": 0.31,
+      "carbsGPer100g": 13.95,
+      "fatGPer100g": 0.53
+    },
+    {
+      "code": "E004",
+      "name": "Apple, small, Kashmir",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 269,
+      "proteinGPer100g": 0.27,
+      "carbsGPer100g": 13.99,
+      "fatGPer100g": 0.6
+    },
+    {
+      "code": "E005",
+      "name": "Apricot, dried",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1321,
+      "proteinGPer100g": 3.17,
+      "carbsGPer100g": 72.63,
+      "fatGPer100g": 0.74
+    },
+    {
+      "code": "E006",
+      "name": "Apricot, processed",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 236,
+      "proteinGPer100g": 1.47,
+      "carbsGPer100g": 10.93,
+      "fatGPer100g": 0.64
+    },
+    {
+      "code": "H002",
+      "name": "Arecanut, dried, brown",
+      "group": "Nuts and Oil Seeds",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1467,
+      "proteinGPer100g": 5.78,
+      "carbsGPer100g": 70.42,
+      "fatGPer100g": 4.35
+    },
+    {
+      "code": "H003",
+      "name": "Arecanut, dried, red color",
+      "group": "Nuts and Oil Seeds",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1477,
+      "proteinGPer100g": 6.46,
+      "carbsGPer100g": 70.27,
+      "fatGPer100g": 4.46
+    },
+    {
+      "code": "H004",
+      "name": "Arecanut, fresh",
+      "group": "Nuts and Oil Seeds",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1024,
+      "proteinGPer100g": 2.73,
+      "carbsGPer100g": 45,
+      "fatGPer100g": 5.51
+    },
+    {
+      "code": "P004",
+      "name": "Ari fish",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 415,
+      "proteinGPer100g": 22.01,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 1.11
+    },
+    {
+      "code": "G019",
+      "name": "Asafoetida",
+      "group": "Condiments and Spices",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1387,
+      "proteinGPer100g": 6.34,
+      "carbsGPer100g": 71.95,
+      "fatGPer100g": 1.26
+    },
+    {
+      "code": "D001",
+      "name": "Ash gourd",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 73,
+      "proteinGPer100g": 0.79,
+      "carbsGPer100g": 2.84,
+      "fatGPer100g": 0.14
+    },
+    {
+      "code": "E007",
+      "name": "Avocado fruit",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 604,
+      "proteinGPer100g": 2.95,
+      "carbsGPer100g": 1.75,
+      "fatGPer100g": 13.86
+    },
+    {
+      "code": "E008",
+      "name": "Bael fruit",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 569,
+      "proteinGPer100g": 2.63,
+      "carbsGPer100g": 28.21,
+      "fatGPer100g": 0.57
+    },
+    {
+      "code": "A003",
+      "name": "Bajra",
+      "group": "Cereals and Millets",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1456,
+      "proteinGPer100g": 10.96,
+      "carbsGPer100g": 61.78,
+      "fatGPer100g": 5.43
+    },
+    {
+      "code": "D002",
+      "name": "Bamboo shoot, tender",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 68,
+      "proteinGPer100g": 1.33,
+      "carbsGPer100g": 1.67,
+      "fatGPer100g": 0.35
+    },
+    {
+      "code": "E009",
+      "name": "Banana, ripe, montham",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 463,
+      "proteinGPer100g": 1.25,
+      "carbsGPer100g": 24.95,
+      "fatGPer100g": 0.32
+    },
+    {
+      "code": "E010",
+      "name": "Banana, ripe, poovam",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 445,
+      "proteinGPer100g": 1.49,
+      "carbsGPer100g": 23.41,
+      "fatGPer100g": 0.35
+    },
+    {
+      "code": "E011",
+      "name": "Banana, ripe, red",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 467,
+      "proteinGPer100g": 1.29,
+      "carbsGPer100g": 25.21,
+      "fatGPer100g": 0.29
+    },
+    {
+      "code": "E012",
+      "name": "Banana, ripe, robusta",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 440,
+      "proteinGPer100g": 1.23,
+      "carbsGPer100g": 23.63,
+      "fatGPer100g": 0.33
+    },
+    {
+      "code": "A004",
+      "name": "Barley",
+      "group": "Cereals and Millets",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1321,
+      "proteinGPer100g": 10.94,
+      "carbsGPer100g": 61.29,
+      "fatGPer100g": 1.3
+    },
+    {
+      "code": "C007",
+      "name": "Basella leaves",
+      "group": "Green Leafy Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 82,
+      "proteinGPer100g": 1.57,
+      "carbsGPer100g": 2.01,
+      "fatGPer100g": 0.45
+    },
+    {
+      "code": "C008",
+      "name": "Bathua leaves",
+      "group": "Green Leafy Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 116,
+      "proteinGPer100g": 2.5,
+      "carbsGPer100g": 2.56,
+      "fatGPer100g": 0.44
+    },
+    {
+      "code": "D003",
+      "name": "Bean scarlet, tender",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 179,
+      "proteinGPer100g": 2.86,
+      "carbsGPer100g": 5.16,
+      "fatGPer100g": 0.99
+    },
+    {
+      "code": "O028",
+      "name": "Beef, brain",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 523,
+      "proteinGPer100g": 10.55,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 9.28
+    },
+    {
+      "code": "O026",
+      "name": "Beef, chops",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 585,
+      "proteinGPer100g": 19.82,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 6.71
+    },
+    {
+      "code": "O031",
+      "name": "Beef, heart",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 433,
+      "proteinGPer100g": 17.68,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 3.57
+    },
+    {
+      "code": "O035",
+      "name": "Beef, kidneys",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 439,
+      "proteinGPer100g": 17.09,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 4.01
+    },
+    {
+      "code": "O032",
+      "name": "Beef, liver",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 499,
+      "proteinGPer100g": 20.73,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 3.96
+    },
+    {
+      "code": "O030",
+      "name": "Beef, lungs",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 351,
+      "proteinGPer100g": 15.66,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 2.28
+    },
+    {
+      "code": "O027",
+      "name": "Beef, round (leg)",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 658,
+      "proteinGPer100g": 22.64,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 7.38
+    },
+    {
+      "code": "O025",
+      "name": "Beef, shoulder",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 889,
+      "proteinGPer100g": 20.56,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 14.59
+    },
+    {
+      "code": "O034",
+      "name": "Beef, spleen",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 378,
+      "proteinGPer100g": 17.42,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 2.22
+    },
+    {
+      "code": "O029",
+      "name": "Beef, tongue",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 731,
+      "proteinGPer100g": 15.63,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 12.57
+    },
+    {
+      "code": "O033",
+      "name": "Beef, tripe",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 316,
+      "proteinGPer100g": 13.1,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 2.51
+    },
+    {
+      "code": "C009",
+      "name": "Beet greens",
+      "group": "Green Leafy Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 145,
+      "proteinGPer100g": 2.38,
+      "carbsGPer100g": 3.86,
+      "fatGPer100g": 0.75
+    },
+    {
+      "code": "F001",
+      "name": "Beet root",
+      "group": "Roots and Tubers",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 149,
+      "proteinGPer100g": 1.95,
+      "carbsGPer100g": 6.18,
+      "fatGPer100g": 0.14
+    },
+    {
+      "code": "B001",
+      "name": "Bengal gram, dal",
+      "group": "Grain Legumes",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1377,
+      "proteinGPer100g": 21.55,
+      "carbsGPer100g": 46.72,
+      "fatGPer100g": 5.31
+    },
+    {
+      "code": "B002",
+      "name": "Bengal gram, whole",
+      "group": "Grain Legumes",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1201,
+      "proteinGPer100g": 18.77,
+      "carbsGPer100g": 39.56,
+      "fatGPer100g": 5.11
+    },
+    {
+      "code": "C010",
+      "name": "Betel leaves, big (kolkata)",
+      "group": "Green Leafy Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 202,
+      "proteinGPer100g": 2.51,
+      "carbsGPer100g": 7.37,
+      "fatGPer100g": 0.75
+    },
+    {
+      "code": "C011",
+      "name": "Betel leaves, small",
+      "group": "Green Leafy Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 183,
+      "proteinGPer100g": 2.62,
+      "carbsGPer100g": 6.16,
+      "fatGPer100g": 0.75
+    },
+    {
+      "code": "P005",
+      "name": "Betki",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 284,
+      "proteinGPer100g": 15.28,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 0.29
+    },
+    {
+      "code": "D006",
+      "name": "Bitter gourd, jagged, smooth ridges, elongate",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 81,
+      "proteinGPer100g": 1.61,
+      "carbsGPer100g": 2.29,
+      "fatGPer100g": 0.26
+    },
+    {
+      "code": "D004",
+      "name": "Bitter gourd, jagged, teeth ridges, elongate",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 87,
+      "proteinGPer100g": 1.44,
+      "carbsGPer100g": 2.82,
+      "fatGPer100g": 0.24
+    },
+    {
+      "code": "D005",
+      "name": "Bitter gourd, jagged, teeth ridges, short",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 79,
+      "proteinGPer100g": 1.34,
+      "carbsGPer100g": 2.53,
+      "fatGPer100g": 0.24
+    },
+    {
+      "code": "E013",
+      "name": "Black berry",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 227,
+      "proteinGPer100g": 0.92,
+      "carbsGPer100g": 10.64,
+      "fatGPer100g": 0.63
+    },
+    {
+      "code": "B003",
+      "name": "Black gram, dal",
+      "group": "Grain Legumes",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1356,
+      "proteinGPer100g": 23.06,
+      "carbsGPer100g": 51,
+      "fatGPer100g": 1.69
+    },
+    {
+      "code": "B004",
+      "name": "Black gram, whole",
+      "group": "Grain Legumes",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1219,
+      "proteinGPer100g": 21.97,
+      "carbsGPer100g": 43.99,
+      "fatGPer100g": 1.58
+    },
+    {
+      "code": "P006",
+      "name": "Black snapper",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 377,
+      "proteinGPer100g": 19.5,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 1.24
+    },
+    {
+      "code": "P007",
+      "name": "Bombay duck",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 287,
+      "proteinGPer100g": 13.53,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 1.03
+    },
+    {
+      "code": "P008",
+      "name": "Bommuralu",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 485,
+      "proteinGPer100g": 22.3,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 2.87
+    },
+    {
+      "code": "D009",
+      "name": "Bottle gourd, elongate, dark green",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 54,
+      "proteinGPer100g": 0.49,
+      "carbsGPer100g": 2.25,
+      "fatGPer100g": 0.13
+    },
+    {
+      "code": "D007",
+      "name": "Bottle gourd, elongate, pale green",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 46,
+      "proteinGPer100g": 0.53,
+      "carbsGPer100g": 1.68,
+      "fatGPer100g": 0.13
+    },
+    {
+      "code": "D008",
+      "name": "Bottle gourd, round, pale green",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 57,
+      "proteinGPer100g": 0.42,
+      "carbsGPer100g": 2.53,
+      "fatGPer100g": 0.12
+    },
+    {
+      "code": "D031",
+      "name": "Brinjal - all varieties",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 106,
+      "proteinGPer100g": 1.48,
+      "carbsGPer100g": 3.52,
+      "fatGPer100g": 0.32
+    },
+    {
+      "code": "D010",
+      "name": "Brinjal-1",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 114,
+      "proteinGPer100g": 1.77,
+      "carbsGPer100g": 3.49,
+      "fatGPer100g": 0.39
+    },
+    {
+      "code": "D019",
+      "name": "Brinjal-10",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 116,
+      "proteinGPer100g": 1.68,
+      "carbsGPer100g": 4.08,
+      "fatGPer100g": 0.25
+    },
+    {
+      "code": "D020",
+      "name": "Brinjal-11",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 105,
+      "proteinGPer100g": 1.43,
+      "carbsGPer100g": 3.53,
+      "fatGPer100g": 0.31
+    },
+    {
+      "code": "D021",
+      "name": "Brinjal-12",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 93,
+      "proteinGPer100g": 1.6,
+      "carbsGPer100g": 2.73,
+      "fatGPer100g": 0.27
+    },
+    {
+      "code": "D022",
+      "name": "Brinjal-13",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 124,
+      "proteinGPer100g": 1.49,
+      "carbsGPer100g": 4.51,
+      "fatGPer100g": 0.31
+    },
+    {
+      "code": "D023",
+      "name": "Brinjal-14",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 106,
+      "proteinGPer100g": 1.56,
+      "carbsGPer100g": 3.27,
+      "fatGPer100g": 0.35
+    },
+    {
+      "code": "D024",
+      "name": "Brinjal-15",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 114,
+      "proteinGPer100g": 1.58,
+      "carbsGPer100g": 3.96,
+      "fatGPer100g": 0.29
+    },
+    {
+      "code": "D025",
+      "name": "Brinjal-16",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 103,
+      "proteinGPer100g": 1.26,
+      "carbsGPer100g": 3.46,
+      "fatGPer100g": 0.34
+    },
+    {
+      "code": "D026",
+      "name": "Brinjal-17",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 91,
+      "proteinGPer100g": 1.18,
+      "carbsGPer100g": 2.89,
+      "fatGPer100g": 0.36
+    },
+    {
+      "code": "D027",
+      "name": "Brinjal-18",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 116,
+      "proteinGPer100g": 1.47,
+      "carbsGPer100g": 4.1,
+      "fatGPer100g": 0.33
+    },
+    {
+      "code": "D028",
+      "name": "Brinjal-19",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 100,
+      "proteinGPer100g": 1.26,
+      "carbsGPer100g": 3.39,
+      "fatGPer100g": 0.31
+    },
+    {
+      "code": "D011",
+      "name": "Brinjal-2",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 99,
+      "proteinGPer100g": 1.82,
+      "carbsGPer100g": 2.71,
+      "fatGPer100g": 0.34
+    },
+    {
+      "code": "D029",
+      "name": "Brinjal-20",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 99,
+      "proteinGPer100g": 1.44,
+      "carbsGPer100g": 3.15,
+      "fatGPer100g": 0.34
+    },
+    {
+      "code": "D030",
+      "name": "Brinjal-21",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 113,
+      "proteinGPer100g": 1.36,
+      "carbsGPer100g": 3.93,
+      "fatGPer100g": 0.35
+    },
+    {
+      "code": "D012",
+      "name": "Brinjal-3",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 102,
+      "proteinGPer100g": 1.36,
+      "carbsGPer100g": 3.38,
+      "fatGPer100g": 0.33
+    },
+    {
+      "code": "D013",
+      "name": "Brinjal-4",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 100,
+      "proteinGPer100g": 1.51,
+      "carbsGPer100g": 3.19,
+      "fatGPer100g": 0.31
+    },
+    {
+      "code": "D014",
+      "name": "Brinjal-5",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 111,
+      "proteinGPer100g": 1.38,
+      "carbsGPer100g": 4.02,
+      "fatGPer100g": 0.29
+    },
+    {
+      "code": "D015",
+      "name": "Brinjal-6",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 97,
+      "proteinGPer100g": 1.46,
+      "carbsGPer100g": 3.29,
+      "fatGPer100g": 0.29
+    },
+    {
+      "code": "D016",
+      "name": "Brinjal-7",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 98,
+      "proteinGPer100g": 1.4,
+      "carbsGPer100g": 3.1,
+      "fatGPer100g": 0.37
+    },
+    {
+      "code": "D017",
+      "name": "Brinjal-8",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 117,
+      "proteinGPer100g": 1.82,
+      "carbsGPer100g": 3.75,
+      "fatGPer100g": 0.33
+    },
+    {
+      "code": "D018",
+      "name": "Brinjal-9",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 106,
+      "proteinGPer100g": 1.47,
+      "carbsGPer100g": 3.52,
+      "fatGPer100g": 0.35
+    },
+    {
+      "code": "D032",
+      "name": "Broad beans",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 123,
+      "proteinGPer100g": 3.85,
+      "carbsGPer100g": 2.11,
+      "fatGPer100g": 0.15
+    },
+    {
+      "code": "C012",
+      "name": "Brussels sprouts",
+      "group": "Green Leafy Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 185,
+      "proteinGPer100g": 4.26,
+      "carbsGPer100g": 5.09,
+      "fatGPer100g": 0.5
+    },
+    {
+      "code": "J001",
+      "name": "Button mushroom, fresh",
+      "group": "Mushrooms",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 115,
+      "proteinGPer100g": 3.68,
+      "carbsGPer100g": 1.98,
+      "fatGPer100g": 0.42
+    },
+    {
+      "code": "C013",
+      "name": "Cabbage, Chinese",
+      "group": "Green Leafy Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 75,
+      "proteinGPer100g": 1.58,
+      "carbsGPer100g": 2.36,
+      "fatGPer100g": 0.13
+    },
+    {
+      "code": "C014",
+      "name": "Cabbage, collard greens",
+      "group": "Green Leafy Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 126,
+      "proteinGPer100g": 3.63,
+      "carbsGPer100g": 2.79,
+      "fatGPer100g": 0.27
+    },
+    {
+      "code": "C015",
+      "name": "Cabbage, green",
+      "group": "Green Leafy Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 90,
+      "proteinGPer100g": 1.36,
+      "carbsGPer100g": 3.25,
+      "fatGPer100g": 0.12
+    },
+    {
+      "code": "C016",
+      "name": "Cabbage, violet",
+      "group": "Green Leafy Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 97,
+      "proteinGPer100g": 1.39,
+      "carbsGPer100g": 3.54,
+      "fatGPer100g": 0.21
+    },
+    {
+      "code": "O039",
+      "name": "Calf, brain",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 448,
+      "proteinGPer100g": 9.84,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 7.6
+    },
+    {
+      "code": "O037",
+      "name": "Calf, chops",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 524,
+      "proteinGPer100g": 22.47,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 3.85
+    },
+    {
+      "code": "O041",
+      "name": "Calf, heart",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 459,
+      "proteinGPer100g": 18.84,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 3.75
+    },
+    {
+      "code": "O044",
+      "name": "Calf, kidneys",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 387,
+      "proteinGPer100g": 15.16,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 3.5
+    },
+    {
+      "code": "O042",
+      "name": "Calf, liver",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 503,
+      "proteinGPer100g": 21.02,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 3.95
+    },
+    {
+      "code": "O038",
+      "name": "Calf, round (leg)",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 615,
+      "proteinGPer100g": 21.1,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 6.92
+    },
+    {
+      "code": "O036",
+      "name": "Calf, shoulder",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 633,
+      "proteinGPer100g": 20.98,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 7.47
+    },
+    {
+      "code": "O043",
+      "name": "Calf, spleen",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 379,
+      "proteinGPer100g": 17.71,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 2.12
+    },
+    {
+      "code": "O040",
+      "name": "Calf, tongue",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 737,
+      "proteinGPer100g": 17.78,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 11.76
+    },
+    {
+      "code": "D033",
+      "name": "Capsicum, green",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 68,
+      "proteinGPer100g": 1.11,
+      "carbsGPer100g": 1.84,
+      "fatGPer100g": 0.34
+    },
+    {
+      "code": "D034",
+      "name": "Capsicum, red",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 83,
+      "proteinGPer100g": 1.47,
+      "carbsGPer100g": 2.14,
+      "fatGPer100g": 0.47
+    },
+    {
+      "code": "D035",
+      "name": "Capsicum, yellow",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 78,
+      "proteinGPer100g": 1.35,
+      "carbsGPer100g": 1.95,
+      "fatGPer100g": 0.41
+    },
+    {
+      "code": "G021",
+      "name": "Cardamom, black",
+      "group": "Condiments and Spices",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1132,
+      "proteinGPer100g": 6.69,
+      "carbsGPer100g": 52.53,
+      "fatGPer100g": 2.8
+    },
+    {
+      "code": "G020",
+      "name": "Cardamom, green",
+      "group": "Condiments and Spices",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1067,
+      "proteinGPer100g": 8.1,
+      "carbsGPer100g": 47.76,
+      "fatGPer100g": 2.6
+    },
+    {
+      "code": "F002",
+      "name": "Carrot, orange",
+      "group": "Roots and Tubers",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 139,
+      "proteinGPer100g": 0.95,
+      "carbsGPer100g": 5.55,
+      "fatGPer100g": 0.47
+    },
+    {
+      "code": "F003",
+      "name": "Carrot, red",
+      "group": "Roots and Tubers",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 160,
+      "proteinGPer100g": 1.04,
+      "carbsGPer100g": 6.71,
+      "fatGPer100g": 0.47
+    },
+    {
+      "code": "H005",
+      "name": "Cashew nut",
+      "group": "Nuts and Oil Seeds",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 2438,
+      "proteinGPer100g": 18.78,
+      "carbsGPer100g": 25.46,
+      "fatGPer100g": 45.2
+    },
+    {
+      "code": "P009",
+      "name": "Cat fish",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 456,
+      "proteinGPer100g": 22.18,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 2.13
+    },
+    {
+      "code": "S001",
+      "name": "Cat fish",
+      "group": "Fresh Water Fish and Shellfish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 518,
+      "proteinGPer100g": 15.86,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 6.24
+    },
+    {
+      "code": "S002",
+      "name": "Catla",
+      "group": "Fresh Water Fish and Shellfish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 394,
+      "proteinGPer100g": 17.94,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 2.15
+    },
+    {
+      "code": "D036",
+      "name": "Cauliflower",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 96,
+      "proteinGPer100g": 2.15,
+      "carbsGPer100g": 2.03,
+      "fatGPer100g": 0.44
+    },
+    {
+      "code": "C017",
+      "name": "Cauliflower leaves",
+      "group": "Green Leafy Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 148,
+      "proteinGPer100g": 3.9,
+      "carbsGPer100g": 3.39,
+      "fatGPer100g": 0.42
+    },
+    {
+      "code": "D037",
+      "name": "Celery stalk",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 69,
+      "proteinGPer100g": 0.98,
+      "carbsGPer100g": 2.33,
+      "fatGPer100g": 0.24
+    },
+    {
+      "code": "P010",
+      "name": "Chakla",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 406,
+      "proteinGPer100g": 20.21,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 1.68
+    },
+    {
+      "code": "P011",
+      "name": "Chappal",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 317,
+      "proteinGPer100g": 17.17,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 0.67
+    },
+    {
+      "code": "P012",
+      "name": "Chelu",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 366,
+      "proteinGPer100g": 20.02,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 0.7
+    },
+    {
+      "code": "P013",
+      "name": "Chembali",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 406,
+      "proteinGPer100g": 20.06,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 1.77
+    },
+    {
+      "code": "E014",
+      "name": "Cherries, red",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 250,
+      "proteinGPer100g": 1.49,
+      "carbsGPer100g": 11.87,
+      "fatGPer100g": 0.46
+    },
+    {
+      "code": "J002",
+      "name": "Chicken mushroom, fresh",
+      "group": "Mushrooms",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 89,
+      "proteinGPer100g": 1.84,
+      "carbsGPer100g": 2.76,
+      "fatGPer100g": 0.25
+    },
+    {
+      "code": "N003",
+      "name": "Chicken, poultry, breast, skinless",
+      "group": "Poultry",
+      "tags": "nonveg",
+      "energyKjPer100g": 704,
+      "proteinGPer100g": 21.81,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 9
+    },
+    {
+      "code": "N001",
+      "name": "Chicken, poultry, leg, skinless",
+      "group": "Poultry",
+      "tags": "nonveg",
+      "energyKjPer100g": 1605,
+      "proteinGPer100g": 19.44,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 12.64
+    },
+    {
+      "code": "N002",
+      "name": "Chicken, poultry, thigh, skinless",
+      "group": "Poultry",
+      "tags": "nonveg",
+      "energyKjPer100g": 836,
+      "proteinGPer100g": 18.18,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 14.23
+    },
+    {
+      "code": "N004",
+      "name": "Chicken, poultry, wing, skinless",
+      "group": "Poultry",
+      "tags": "nonveg",
+      "energyKjPer100g": 807,
+      "proteinGPer100g": 17.42,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 13.81
+    },
+    {
+      "code": "G008",
+      "name": "Chillies, green - all varieties",
+      "group": "Condiments and Spices",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 177,
+      "proteinGPer100g": 2.36,
+      "carbsGPer100g": 5.86,
+      "fatGPer100g": 0.72
+    },
+    {
+      "code": "G001",
+      "name": "Chillies, green-1",
+      "group": "Condiments and Spices",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 191,
+      "proteinGPer100g": 2.62,
+      "carbsGPer100g": 6.32,
+      "fatGPer100g": 0.73
+    },
+    {
+      "code": "G002",
+      "name": "Chillies, green-2",
+      "group": "Condiments and Spices",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 167,
+      "proteinGPer100g": 2.28,
+      "carbsGPer100g": 5.27,
+      "fatGPer100g": 0.75
+    },
+    {
+      "code": "G003",
+      "name": "Chillies, green-3",
+      "group": "Condiments and Spices",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 169,
+      "proteinGPer100g": 2.38,
+      "carbsGPer100g": 5.23,
+      "fatGPer100g": 0.75
+    },
+    {
+      "code": "G004",
+      "name": "Chillies, green-4",
+      "group": "Condiments and Spices",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 190,
+      "proteinGPer100g": 2.33,
+      "carbsGPer100g": 6.63,
+      "fatGPer100g": 0.74
+    },
+    {
+      "code": "G005",
+      "name": "Chillies, green-5",
+      "group": "Condiments and Spices",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 180,
+      "proteinGPer100g": 2.01,
+      "carbsGPer100g": 6.64,
+      "fatGPer100g": 0.65
+    },
+    {
+      "code": "G006",
+      "name": "Chillies, green-6",
+      "group": "Condiments and Spices",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 175,
+      "proteinGPer100g": 3.01,
+      "carbsGPer100g": 5.31,
+      "fatGPer100g": 0.64
+    },
+    {
+      "code": "G007",
+      "name": "Chillies, green-7",
+      "group": "Condiments and Spices",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 163,
+      "proteinGPer100g": 2.12,
+      "carbsGPer100g": 5.61,
+      "fatGPer100g": 0.6
+    },
+    {
+      "code": "G022",
+      "name": "Chillies, red",
+      "group": "Condiments and Spices",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 990,
+      "proteinGPer100g": 12.69,
+      "carbsGPer100g": 29.46,
+      "fatGPer100g": 6.4
+    },
+    {
+      "code": "D038",
+      "name": "Cho-cho-marrow",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 79,
+      "proteinGPer100g": 0.66,
+      "carbsGPer100g": 3.47,
+      "fatGPer100g": 0.15
+    },
+    {
+      "code": "R001",
+      "name": "Clam, green shell",
+      "group": "Marine Mollusks",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 243,
+      "proteinGPer100g": 12.14,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 0.98
+    },
+    {
+      "code": "R002",
+      "name": "Clam, white shell, ribbed",
+      "group": "Marine Mollusks",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 250,
+      "proteinGPer100g": 11.82,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 1.34
+    },
+    {
+      "code": "G023",
+      "name": "Cloves",
+      "group": "Condiments and Spices",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 781,
+      "proteinGPer100g": 5.86,
+      "carbsGPer100g": 18.73,
+      "fatGPer100g": 8.41
+    },
+    {
+      "code": "D039",
+      "name": "Cluster beans",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 168,
+      "proteinGPer100g": 3.55,
+      "carbsGPer100g": 4.91,
+      "fatGPer100g": 0.37
+    },
+    {
+      "code": "T001",
+      "name": "Coconut oil",
+      "group": "Edible Oils and Fats",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 0,
+      "proteinGPer100g": 0,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 100
+    },
+    {
+      "code": "K002",
+      "name": "Coconut Water",
+      "group": "Miscellaneous Foods",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 64,
+      "proteinGPer100g": 0.26,
+      "carbsGPer100g": 3.16,
+      "fatGPer100g": 0.16
+    },
+    {
+      "code": "H006",
+      "name": "Coconut, kernal, dry",
+      "group": "Nuts and Oil Seeds",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 2611,
+      "proteinGPer100g": 7.27,
+      "carbsGPer100g": 8.01,
+      "fatGPer100g": 63.26
+    },
+    {
+      "code": "H007",
+      "name": "Coconut, kernel, fresh",
+      "group": "Nuts and Oil Seeds",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1711,
+      "proteinGPer100g": 3.84,
+      "carbsGPer100g": 6.3,
+      "fatGPer100g": 41.38
+    },
+    {
+      "code": "F004",
+      "name": "Colocasia",
+      "group": "Roots and Tubers",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 372,
+      "proteinGPer100g": 3.31,
+      "carbsGPer100g": 17.85,
+      "fatGPer100g": 0.17
+    },
+    {
+      "code": "C018",
+      "name": "Colocasia leaves, green",
+      "group": "Green Leafy Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 182,
+      "proteinGPer100g": 3.42,
+      "carbsGPer100g": 3.69,
+      "fatGPer100g": 1.38
+    },
+    {
+      "code": "D040",
+      "name": "Colocasia, stem, black",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 100,
+      "proteinGPer100g": 0.76,
+      "carbsGPer100g": 3.83,
+      "fatGPer100g": 0.34
+    },
+    {
+      "code": "D041",
+      "name": "Colocasia, stem, green",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 81,
+      "proteinGPer100g": 0.91,
+      "carbsGPer100g": 2.86,
+      "fatGPer100g": 0.22
+    },
+    {
+      "code": "G009",
+      "name": "Coriander leaves",
+      "group": "Condiments and Spices",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 130,
+      "proteinGPer100g": 3.52,
+      "carbsGPer100g": 1.93,
+      "fatGPer100g": 0.7
+    },
+    {
+      "code": "G024",
+      "name": "Coriander seeds",
+      "group": "Condiments and Spices",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1125,
+      "proteinGPer100g": 10.66,
+      "carbsGPer100g": 12.98,
+      "fatGPer100g": 17.47
+    },
+    {
+      "code": "T002",
+      "name": "Corn oil",
+      "group": "Edible Oils and Fats",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 0,
+      "proteinGPer100g": 0,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 100.01
+    },
+    {
+      "code": "D042",
+      "name": "Corn, Baby",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 306,
+      "proteinGPer100g": 2.69,
+      "carbsGPer100g": 11.66,
+      "fatGPer100g": 1.33
+    },
+    {
+      "code": "T003",
+      "name": "Cotton seed oil",
+      "group": "Edible Oils and Fats",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 0,
+      "proteinGPer100g": 0,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 99.99
+    },
+    {
+      "code": "N009",
+      "name": "Country hen, breast, with skin",
+      "group": "Poultry",
+      "tags": "nonveg",
+      "energyKjPer100g": 753,
+      "proteinGPer100g": 22.08,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 10.2
+    },
+    {
+      "code": "N007",
+      "name": "Country hen, leg, with skin",
+      "group": "Poultry",
+      "tags": "nonveg",
+      "energyKjPer100g": 723,
+      "proteinGPer100g": 17.01,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 11.73
+    },
+    {
+      "code": "N008",
+      "name": "Country hen, thigh, with skin",
+      "group": "Poultry",
+      "tags": "nonveg",
+      "energyKjPer100g": 785,
+      "proteinGPer100g": 18.29,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 12.82
+    },
+    {
+      "code": "N010",
+      "name": "Country hen, wing, with skin",
+      "group": "Poultry",
+      "tags": "nonveg",
+      "energyKjPer100g": 764,
+      "proteinGPer100g": 18.65,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 12.09
+    },
+    {
+      "code": "B005",
+      "name": "Cowpea, brown",
+      "group": "Grain Legumes",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1340,
+      "proteinGPer100g": 20.36,
+      "carbsGPer100g": 54.62,
+      "fatGPer100g": 1.15
+    },
+    {
+      "code": "B006",
+      "name": "Cowpea, white",
+      "group": "Grain Legumes",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1340,
+      "proteinGPer100g": 21.25,
+      "carbsGPer100g": 53.77,
+      "fatGPer100g": 1.14
+    },
+    {
+      "code": "Q001",
+      "name": "Crab",
+      "group": "Marine Shellfish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 343,
+      "proteinGPer100g": 10.23,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 1.41
+    },
+    {
+      "code": "S007",
+      "name": "Crab",
+      "group": "Fresh Water Fish and Shellfish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 327,
+      "proteinGPer100g": 13.23,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 0.89
+    },
+    {
+      "code": "Q002",
+      "name": "Crab, sea",
+      "group": "Marine Shellfish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 283,
+      "proteinGPer100g": 15.36,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 0.6
+    },
+    {
+      "code": "D043",
+      "name": "Cucumber, green, elongate",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 82,
+      "proteinGPer100g": 0.71,
+      "carbsGPer100g": 3.48,
+      "fatGPer100g": 0.16
+    },
+    {
+      "code": "D044",
+      "name": "Cucumber, green, short",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 73,
+      "proteinGPer100g": 0.83,
+      "carbsGPer100g": 2.82,
+      "fatGPer100g": 0.18
+    },
+    {
+      "code": "D045",
+      "name": "Cucumber, orange, round",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 82,
+      "proteinGPer100g": 0.98,
+      "carbsGPer100g": 3.01,
+      "fatGPer100g": 0.24
+    },
+    {
+      "code": "G025",
+      "name": "Cumin seeds",
+      "group": "Condiments and Spices",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1274,
+      "proteinGPer100g": 13.91,
+      "carbsGPer100g": 22.62,
+      "fatGPer100g": 16.64
+    },
+    {
+      "code": "E015",
+      "name": "Currants, black",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 227,
+      "proteinGPer100g": 1.51,
+      "carbsGPer100g": 9.93,
+      "fatGPer100g": 0.53
+    },
+    {
+      "code": "G010",
+      "name": "Curry leaves",
+      "group": "Condiments and Spices",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 266,
+      "proteinGPer100g": 7.41,
+      "carbsGPer100g": 4.51,
+      "fatGPer100g": 1.06
+    },
+    {
+      "code": "E016",
+      "name": "Custard apple",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 414,
+      "proteinGPer100g": 1.62,
+      "carbsGPer100g": 20.38,
+      "fatGPer100g": 0.67
+    },
+    {
+      "code": "E018",
+      "name": "Dates, dry, dark brown",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1301,
+      "proteinGPer100g": 2.38,
+      "carbsGPer100g": 72.67,
+      "fatGPer100g": 0.35
+    },
+    {
+      "code": "E017",
+      "name": "Dates, dry, pale brown",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1340,
+      "proteinGPer100g": 2.45,
+      "carbsGPer100g": 74.91,
+      "fatGPer100g": 0.35
+    },
+    {
+      "code": "E019",
+      "name": "Dates, processed",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1197,
+      "proteinGPer100g": 1.18,
+      "carbsGPer100g": 67.95,
+      "fatGPer100g": 0.41
+    },
+    {
+      "code": "D046",
+      "name": "Drumstick",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 123,
+      "proteinGPer100g": 2.62,
+      "carbsGPer100g": 3.76,
+      "fatGPer100g": 0.12
+    },
+    {
+      "code": "C019",
+      "name": "Drumstick leaves",
+      "group": "Green Leafy Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 282,
+      "proteinGPer100g": 6.41,
+      "carbsGPer100g": 5.62,
+      "fatGPer100g": 1.64
+    },
+    {
+      "code": "N011",
+      "name": "Duck, meat, with skin",
+      "group": "Poultry",
+      "tags": "nonveg",
+      "energyKjPer100g": 547,
+      "proteinGPer100g": 19.07,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 6.03
+    },
+    {
+      "code": "M010",
+      "name": "Egg, country hen, omlet",
+      "group": "Egg and Egg Products",
+      "tags": "eggetarian fishetarian nonveg",
+      "energyKjPer100g": 855,
+      "proteinGPer100g": 14.8,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 16.3
+    },
+    {
+      "code": "M009",
+      "name": "Egg, country hen, whole, boiled",
+      "group": "Egg and Egg Products",
+      "tags": "eggetarian fishetarian nonveg",
+      "energyKjPer100g": 767,
+      "proteinGPer100g": 14.43,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 14.1
+    },
+    {
+      "code": "M008",
+      "name": "Egg, country hen, whole, raw",
+      "group": "Egg and Egg Products",
+      "tags": "eggetarian fishetarian nonveg",
+      "energyKjPer100g": 704,
+      "proteinGPer100g": 13.14,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 13
+    },
+    {
+      "code": "M011",
+      "name": "Egg, duck, whole, boiled",
+      "group": "Egg and Egg Products",
+      "tags": "eggetarian fishetarian nonveg",
+      "energyKjPer100g": 738,
+      "proteinGPer100g": 13.8,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 13.61
+    },
+    {
+      "code": "M013",
+      "name": "Egg, duck, whole, omlet",
+      "group": "Egg and Egg Products",
+      "tags": "eggetarian fishetarian nonveg",
+      "energyKjPer100g": 804,
+      "proteinGPer100g": 15.1,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 14.8
+    },
+    {
+      "code": "M012",
+      "name": "Egg, duck, whole, raw",
+      "group": "Egg and Egg Products",
+      "tags": "eggetarian fishetarian nonveg",
+      "energyKjPer100g": 760,
+      "proteinGPer100g": 14.6,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 13.83
+    },
+    {
+      "code": "M007",
+      "name": "Egg, poultry, omlet",
+      "group": "Egg and Egg Products",
+      "tags": "eggetarian fishetarian nonveg",
+      "energyKjPer100g": 710,
+      "proteinGPer100g": 16.53,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 11.6
+    },
+    {
+      "code": "M005",
+      "name": "Egg, poultry, white, boiled",
+      "group": "Egg and Egg Products",
+      "tags": "eggetarian fishetarian nonveg",
+      "energyKjPer100g": 220,
+      "proteinGPer100g": 12.37,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 0.26
+    },
+    {
+      "code": "M002",
+      "name": "Egg, poultry, white, raw",
+      "group": "Egg and Egg Products",
+      "tags": "eggetarian fishetarian nonveg",
+      "energyKjPer100g": 187,
+      "proteinGPer100g": 10.84,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 0.06
+    },
+    {
+      "code": "M004",
+      "name": "Egg, poultry, whole, boiled",
+      "group": "Egg and Egg Products",
+      "tags": "eggetarian fishetarian nonveg",
+      "energyKjPer100g": 618,
+      "proteinGPer100g": 13.43,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 10.54
+    },
+    {
+      "code": "M001",
+      "name": "Egg, poultry, whole, raw",
+      "group": "Egg and Egg Products",
+      "tags": "eggetarian fishetarian nonveg",
+      "energyKjPer100g": 564,
+      "proteinGPer100g": 13.28,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 9.15
+    },
+    {
+      "code": "M006",
+      "name": "Egg, poultry, yolk, boiled",
+      "group": "Egg and Egg Products",
+      "tags": "eggetarian fishetarian nonveg",
+      "energyKjPer100g": 1290,
+      "proteinGPer100g": 16.13,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 27.46
+    },
+    {
+      "code": "M003",
+      "name": "Egg, poultry, yolk, raw",
+      "group": "Egg and Egg Products",
+      "tags": "eggetarian fishetarian nonveg",
+      "energyKjPer100g": 1242,
+      "proteinGPer100g": 15.74,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 26.34
+    },
+    {
+      "code": "M015",
+      "name": "Egg, quial, whole, boiled",
+      "group": "Egg and Egg Products",
+      "tags": "eggetarian fishetarian nonveg",
+      "energyKjPer100g": 647,
+      "proteinGPer100g": 13.03,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 11.5
+    },
+    {
+      "code": "M014",
+      "name": "Egg, quial, whole, raw",
+      "group": "Egg and Egg Products",
+      "tags": "eggetarian fishetarian nonveg",
+      "energyKjPer100g": 635,
+      "proteinGPer100g": 12.39,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 11.46
+    },
+    {
+      "code": "P092",
+      "name": "Eggs, Cat fish",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 600,
+      "proteinGPer100g": 24.68,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 5.28
+    },
+    {
+      "code": "N012",
+      "name": "Emu, meat, skinless",
+      "group": "Poultry",
+      "tags": "nonveg",
+      "energyKjPer100g": 556,
+      "proteinGPer100g": 22.65,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 4.62
+    },
+    {
+      "code": "P014",
+      "name": "Eri meen",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 454,
+      "proteinGPer100g": 22.3,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 2.02
+    },
+    {
+      "code": "C020",
+      "name": "Fenugreek leaves",
+      "group": "Green Leafy Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 144,
+      "proteinGPer100g": 3.68,
+      "carbsGPer100g": 2.17,
+      "fatGPer100g": 0.83
+    },
+    {
+      "code": "G026",
+      "name": "Fenugreek seeds",
+      "group": "Condiments and Spices",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 983,
+      "proteinGPer100g": 25.41,
+      "carbsGPer100g": 10.57,
+      "fatGPer100g": 5.72
+    },
+    {
+      "code": "B007",
+      "name": "Field bean, black",
+      "group": "Grain Legumes",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1155,
+      "proteinGPer100g": 19.93,
+      "carbsGPer100g": 43.46,
+      "fatGPer100g": 0.92
+    },
+    {
+      "code": "B008",
+      "name": "Field bean, brown",
+      "group": "Grain Legumes",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1184,
+      "proteinGPer100g": 19.9,
+      "carbsGPer100g": 45.24,
+      "fatGPer100g": 0.98
+    },
+    {
+      "code": "B009",
+      "name": "Field bean, white",
+      "group": "Grain Legumes",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1173,
+      "proteinGPer100g": 19.84,
+      "carbsGPer100g": 44.53,
+      "fatGPer100g": 0.94
+    },
+    {
+      "code": "D047",
+      "name": "Field beans, tender, broad",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 129,
+      "proteinGPer100g": 3.06,
+      "carbsGPer100g": 2.75,
+      "fatGPer100g": 0.64
+    },
+    {
+      "code": "D048",
+      "name": "Field beans, tender, lean",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 140,
+      "proteinGPer100g": 3.71,
+      "carbsGPer100g": 2.85,
+      "fatGPer100g": 0.6
+    },
+    {
+      "code": "E020",
+      "name": "Fig",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 341,
+      "proteinGPer100g": 2.03,
+      "carbsGPer100g": 16.28,
+      "fatGPer100g": 0.37
+    },
+    {
+      "code": "D049",
+      "name": "French beans, country",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 102,
+      "proteinGPer100g": 2.49,
+      "carbsGPer100g": 2.68,
+      "fatGPer100g": 0.26
+    },
+    {
+      "code": "D050",
+      "name": "French beans, hybrid",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 93,
+      "proteinGPer100g": 2.12,
+      "carbsGPer100g": 2.63,
+      "fatGPer100g": 0.19
+    },
+    {
+      "code": "S003",
+      "name": "Freshwater Eel",
+      "group": "Fresh Water Fish and Shellfish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 451,
+      "proteinGPer100g": 20.41,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 2.63
+    },
+    {
+      "code": "C021",
+      "name": "Garden cress",
+      "group": "Green Leafy Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 208,
+      "proteinGPer100g": 5.62,
+      "carbsGPer100g": 4.48,
+      "fatGPer100g": 0.8
+    },
+    {
+      "code": "H008",
+      "name": "Garden cress, seeds",
+      "group": "Nuts and Oil Seeds",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1863,
+      "proteinGPer100g": 23.36,
+      "carbsGPer100g": 33.66,
+      "fatGPer100g": 23.74
+    },
+    {
+      "code": "G011",
+      "name": "Garlic, big clove",
+      "group": "Condiments and Spices",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 518,
+      "proteinGPer100g": 6.92,
+      "carbsGPer100g": 21.93,
+      "fatGPer100g": 0.16
+    },
+    {
+      "code": "G013",
+      "name": "Garlic, single clove, Kashmir",
+      "group": "Condiments and Spices",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 523,
+      "proteinGPer100g": 6.12,
+      "carbsGPer100g": 23.46,
+      "fatGPer100g": 0.16
+    },
+    {
+      "code": "G012",
+      "name": "Garlic, small clove",
+      "group": "Condiments and Spices",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 514,
+      "proteinGPer100g": 6.75,
+      "carbsGPer100g": 21.84,
+      "fatGPer100g": 0.14
+    },
+    {
+      "code": "T013",
+      "name": "Ghee",
+      "group": "Edible Oils and Fats",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 0,
+      "proteinGPer100g": 0,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 100
+    },
+    {
+      "code": "T004",
+      "name": "Gingelly oil",
+      "group": "Edible Oils and Fats",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 0,
+      "proteinGPer100g": 0,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 100
+    },
+    {
+      "code": "H009",
+      "name": "Gingelly seeds, black",
+      "group": "Nuts and Oil Seeds",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 2124,
+      "proteinGPer100g": 19.17,
+      "carbsGPer100g": 10.29,
+      "fatGPer100g": 43.1
+    },
+    {
+      "code": "H010",
+      "name": "Gingelly seeds, brown",
+      "group": "Nuts and Oil Seeds",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 2161,
+      "proteinGPer100g": 21.61,
+      "carbsGPer100g": 9.76,
+      "fatGPer100g": 43.22
+    },
+    {
+      "code": "H011",
+      "name": "Gingelly seeds, white",
+      "group": "Nuts and Oil Seeds",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 2174,
+      "proteinGPer100g": 21.7,
+      "carbsGPer100g": 10.83,
+      "fatGPer100g": 43.05
+    },
+    {
+      "code": "G014",
+      "name": "Ginger, fresh",
+      "group": "Condiments and Spices",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 230,
+      "proteinGPer100g": 2.22,
+      "carbsGPer100g": 8.97,
+      "fatGPer100g": 0.85
+    },
+    {
+      "code": "O004",
+      "name": "Goat, brain",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 533,
+      "proteinGPer100g": 13.82,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 8.06
+    },
+    {
+      "code": "O002",
+      "name": "Goat, chops",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 568,
+      "proteinGPer100g": 20.39,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 5.98
+    },
+    {
+      "code": "O007",
+      "name": "Goat, heart",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 492,
+      "proteinGPer100g": 19.38,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 4.4
+    },
+    {
+      "code": "O011",
+      "name": "Goat, kidneys",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 374,
+      "proteinGPer100g": 15.6,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 2.93
+    },
+    {
+      "code": "O003",
+      "name": "Goat, legs",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 669,
+      "proteinGPer100g": 22.07,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 7.94
+    },
+    {
+      "code": "O008",
+      "name": "Goat, liver",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 526,
+      "proteinGPer100g": 20.32,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 4.88
+    },
+    {
+      "code": "O006",
+      "name": "Goat, lungs",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 401,
+      "proteinGPer100g": 16.86,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 3.09
+    },
+    {
+      "code": "O001",
+      "name": "Goat, shoulder, meat",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 787,
+      "proteinGPer100g": 20.33,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 11.94
+    },
+    {
+      "code": "O010",
+      "name": "Goat, spleen",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 401,
+      "proteinGPer100g": 18.45,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 2.37
+    },
+    {
+      "code": "O013",
+      "name": "Goat, testis",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 298,
+      "proteinGPer100g": 12.32,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 2.39
+    },
+    {
+      "code": "O005",
+      "name": "Goat, tongue",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 789,
+      "proteinGPer100g": 16.63,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 13.68
+    },
+    {
+      "code": "O009",
+      "name": "Goat, tripe",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 386,
+      "proteinGPer100g": 15.36,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 3.36
+    },
+    {
+      "code": "O012",
+      "name": "Goat, tube (small intestine)",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 525,
+      "proteinGPer100g": 12.92,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 8.26
+    },
+    {
+      "code": "P015",
+      "name": "Gobro",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 362,
+      "proteinGPer100g": 19.37,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 0.88
+    },
+    {
+      "code": "C022",
+      "name": "Gogu leaves, green",
+      "group": "Green Leafy Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 152,
+      "proteinGPer100g": 1.86,
+      "carbsGPer100g": 4.06,
+      "fatGPer100g": 1.09
+    },
+    {
+      "code": "C023",
+      "name": "Gogu leaves, red",
+      "group": "Green Leafy Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 153,
+      "proteinGPer100g": 1.85,
+      "carbsGPer100g": 4.24,
+      "fatGPer100g": 1.07
+    },
+    {
+      "code": "S004",
+      "name": "Gold fish",
+      "group": "Fresh Water Fish and Shellfish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 396,
+      "proteinGPer100g": 16.91,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 2.94
+    },
+    {
+      "code": "E021",
+      "name": "Goosberry",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 99,
+      "proteinGPer100g": 0.34,
+      "carbsGPer100g": 4.39,
+      "fatGPer100g": 0.16
+    },
+    {
+      "code": "E022",
+      "name": "Grapes, seeded, round, black",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 254,
+      "proteinGPer100g": 0.76,
+      "carbsGPer100g": 13.23,
+      "fatGPer100g": 0.32
+    },
+    {
+      "code": "E023",
+      "name": "Grapes, seeded, round, green",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 235,
+      "proteinGPer100g": 0.77,
+      "carbsGPer100g": 12.19,
+      "fatGPer100g": 0.29
+    },
+    {
+      "code": "E024",
+      "name": "Grapes, seeded, round, red",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 244,
+      "proteinGPer100g": 0.95,
+      "carbsGPer100g": 12.55,
+      "fatGPer100g": 0.29
+    },
+    {
+      "code": "E025",
+      "name": "Grapes, seedless, oval, black",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 395,
+      "proteinGPer100g": 1.41,
+      "carbsGPer100g": 20.48,
+      "fatGPer100g": 0.46
+    },
+    {
+      "code": "E027",
+      "name": "Grapes, seedless, round, black",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 374,
+      "proteinGPer100g": 1.24,
+      "carbsGPer100g": 19.86,
+      "fatGPer100g": 0.35
+    },
+    {
+      "code": "E026",
+      "name": "Grapes, seedless, round, green",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 224,
+      "proteinGPer100g": 0.62,
+      "carbsGPer100g": 11.81,
+      "fatGPer100g": 0.26
+    },
+    {
+      "code": "B010",
+      "name": "Green gram, dal",
+      "group": "Grain Legumes",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1363,
+      "proteinGPer100g": 23.88,
+      "carbsGPer100g": 52.59,
+      "fatGPer100g": 1.35
+    },
+    {
+      "code": "B011",
+      "name": "Green gram, whole",
+      "group": "Grain Legumes",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1229,
+      "proteinGPer100g": 22.53,
+      "carbsGPer100g": 46.13,
+      "fatGPer100g": 1.14
+    },
+    {
+      "code": "H012",
+      "name": "Ground nut",
+      "group": "Nuts and Oil Seeds",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 2176,
+      "proteinGPer100g": 23.65,
+      "carbsGPer100g": 17.27,
+      "fatGPer100g": 39.63
+    },
+    {
+      "code": "T005",
+      "name": "Groundnut oil",
+      "group": "Edible Oils and Fats",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 0,
+      "proteinGPer100g": 0,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 100
+    },
+    {
+      "code": "E029",
+      "name": "Guava, pink flesh",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 195,
+      "proteinGPer100g": 1.19,
+      "carbsGPer100g": 9.14,
+      "fatGPer100g": 0.25
+    },
+    {
+      "code": "E028",
+      "name": "Guava, white flesh",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 135,
+      "proteinGPer100g": 1.44,
+      "carbsGPer100g": 5.13,
+      "fatGPer100g": 0.32
+    },
+    {
+      "code": "N013",
+      "name": "Guinea fowl, meat, with skin",
+      "group": "Poultry",
+      "tags": "nonveg",
+      "energyKjPer100g": 469,
+      "proteinGPer100g": 20.52,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 3.24
+    },
+    {
+      "code": "P016",
+      "name": "Guitar fish",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 400,
+      "proteinGPer100g": 22.56,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 0.44
+    },
+    {
+      "code": "O059",
+      "name": "Hare, chops",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 445,
+      "proteinGPer100g": 20.62,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 2.55
+    },
+    {
+      "code": "O060",
+      "name": "Hare, leg",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 503,
+      "proteinGPer100g": 20.52,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 4.16
+    },
+    {
+      "code": "O058",
+      "name": "Hare, shoulder",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 603,
+      "proteinGPer100g": 21.13,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 6.58
+    },
+    {
+      "code": "P017",
+      "name": "Hilsa",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 1083,
+      "proteinGPer100g": 21.8,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 18.49
+    },
+    {
+      "code": "B012",
+      "name": "Horse gram, whole",
+      "group": "Grain Legumes",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1379,
+      "proteinGPer100g": 21.73,
+      "carbsGPer100g": 57.24,
+      "fatGPer100g": 0.62
+    },
+    {
+      "code": "D051",
+      "name": "Jack fruit, raw",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 110,
+      "proteinGPer100g": 1.98,
+      "carbsGPer100g": 3.48,
+      "fatGPer100g": 0.35
+    },
+    {
+      "code": "E030",
+      "name": "Jack fruit, ripe",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 302,
+      "proteinGPer100g": 2.74,
+      "carbsGPer100g": 14.01,
+      "fatGPer100g": 0.15
+    },
+    {
+      "code": "D052",
+      "name": "Jack fruit, seed, mature",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 322,
+      "proteinGPer100g": 5.79,
+      "carbsGPer100g": 11.81,
+      "fatGPer100g": 0.44
+    },
+    {
+      "code": "I001",
+      "name": "Jaggery, cane",
+      "group": "Sugars",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1480,
+      "proteinGPer100g": 1.85,
+      "carbsGPer100g": 84.87,
+      "fatGPer100g": 0.16
+    },
+    {
+      "code": "P018",
+      "name": "Jallal",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 420,
+      "proteinGPer100g": 21.55,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 1.46
+    },
+    {
+      "code": "E031",
+      "name": "Jambu fruit, ripe",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 235,
+      "proteinGPer100g": 0.82,
+      "carbsGPer100g": 12.3,
+      "fatGPer100g": 0.17
+    },
+    {
+      "code": "P019",
+      "name": "Jathi vela meen",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 453,
+      "proteinGPer100g": 22.45,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 1.92
+    },
+    {
+      "code": "A005",
+      "name": "Jowar",
+      "group": "Cereals and Millets",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1398,
+      "proteinGPer100g": 9.97,
+      "carbsGPer100g": 67.68,
+      "fatGPer100g": 1.73
+    },
+    {
+      "code": "P020",
+      "name": "Kadal bral",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 368,
+      "proteinGPer100g": 18.72,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 1.34
+    },
+    {
+      "code": "P021",
+      "name": "Kadali",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 530,
+      "proteinGPer100g": 22.07,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 4.2
+    },
+    {
+      "code": "P022",
+      "name": "Kalamaara",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 523,
+      "proteinGPer100g": 20.89,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 4.54
+    },
+    {
+      "code": "P023",
+      "name": "Kalava",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 374,
+      "proteinGPer100g": 19.38,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 1.2
+    },
+    {
+      "code": "P024",
+      "name": "Kanamayya",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 367,
+      "proteinGPer100g": 20.19,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 0.65
+    },
+    {
+      "code": "P025",
+      "name": "Kannadi paarai",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 423,
+      "proteinGPer100g": 22.09,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 1.27
+    },
+    {
+      "code": "P026",
+      "name": "Karimeen",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 386,
+      "proteinGPer100g": 19.68,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 1.38
+    },
+    {
+      "code": "P027",
+      "name": "Karnagawala",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 363,
+      "proteinGPer100g": 19.52,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 0.84
+    },
+    {
+      "code": "E032",
+      "name": "Karonda fruit",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 141,
+      "proteinGPer100g": 1.15,
+      "carbsGPer100g": 2.87,
+      "fatGPer100g": 1.67
+    },
+    {
+      "code": "P028",
+      "name": "Kayrai",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 454,
+      "proteinGPer100g": 20.15,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 3
+    },
+    {
+      "code": "L004",
+      "name": "Khoa",
+      "group": "Milk and Milk Products",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1322,
+      "proteinGPer100g": 16.34,
+      "carbsGPer100g": 16.53,
+      "fatGPer100g": 20.62
+    },
+    {
+      "code": "P029",
+      "name": "Kiriyan",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 556,
+      "proteinGPer100g": 22.49,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 4.7
+    },
+    {
+      "code": "P030",
+      "name": "Kite fish",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 413,
+      "proteinGPer100g": 23.07,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 0.56
+    },
+    {
+      "code": "D053",
+      "name": "Knol - Khol",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 67,
+      "proteinGPer100g": 1.58,
+      "carbsGPer100g": 1.39,
+      "fatGPer100g": 0.35
+    },
+    {
+      "code": "C024",
+      "name": "Knol-Khol, leaves",
+      "group": "Green Leafy Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 178,
+      "proteinGPer100g": 3.12,
+      "carbsGPer100g": 6.16,
+      "fatGPer100g": 0.35
+    },
+    {
+      "code": "P031",
+      "name": "Korka",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 528,
+      "proteinGPer100g": 23.72,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 3.36
+    },
+    {
+      "code": "D054",
+      "name": "Kovai, big",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 73,
+      "proteinGPer100g": 1.39,
+      "carbsGPer100g": 2.01,
+      "fatGPer100g": 0.24
+    },
+    {
+      "code": "D055",
+      "name": "Kovai, small",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 80,
+      "proteinGPer100g": 1.22,
+      "carbsGPer100g": 2.41,
+      "fatGPer100g": 0.24
+    },
+    {
+      "code": "P032",
+      "name": "Kulam paarai",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 501,
+      "proteinGPer100g": 21.62,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 3.6
+    },
+    {
+      "code": "D056",
+      "name": "Ladies finger",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 115,
+      "proteinGPer100g": 2.08,
+      "carbsGPer100g": 3.62,
+      "fatGPer100g": 0.22
+    },
+    {
+      "code": "E033",
+      "name": "Lemon, juice",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 153,
+      "proteinGPer100g": 0.41,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 0.75
+    },
+    {
+      "code": "B013",
+      "name": "Lentil dal",
+      "group": "Grain Legumes",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1349,
+      "proteinGPer100g": 24.35,
+      "carbsGPer100g": 52.53,
+      "fatGPer100g": 0.75
+    },
+    {
+      "code": "B014",
+      "name": "Lentil whole, brown",
+      "group": "Grain Legumes",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1251,
+      "proteinGPer100g": 22.49,
+      "carbsGPer100g": 48.47,
+      "fatGPer100g": 0.64
+    },
+    {
+      "code": "B015",
+      "name": "Lentil whole, yellowish",
+      "group": "Grain Legumes",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1246,
+      "proteinGPer100g": 22.87,
+      "carbsGPer100g": 47.91,
+      "fatGPer100g": 0.61
+    },
+    {
+      "code": "C025",
+      "name": "Lettuce",
+      "group": "Green Leafy Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 91,
+      "proteinGPer100g": 1.54,
+      "carbsGPer100g": 3.01,
+      "fatGPer100g": 0.27
+    },
+    {
+      "code": "E034",
+      "name": "Lime, sweet, pulp",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 114,
+      "proteinGPer100g": 0.76,
+      "carbsGPer100g": 5.18,
+      "fatGPer100g": 0.2
+    },
+    {
+      "code": "H014",
+      "name": "Linseeds",
+      "group": "Nuts and Oil Seeds",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1857,
+      "proteinGPer100g": 18.55,
+      "carbsGPer100g": 10.99,
+      "fatGPer100g": 35.67
+    },
+    {
+      "code": "E035",
+      "name": "Litchi",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 225,
+      "proteinGPer100g": 0.99,
+      "carbsGPer100g": 11.41,
+      "fatGPer100g": 0.26
+    },
+    {
+      "code": "Q003",
+      "name": "Lobster, brown",
+      "group": "Marine Shellfish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 292,
+      "proteinGPer100g": 15.96,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 0.56
+    },
+    {
+      "code": "Q004",
+      "name": "Lobster, king size",
+      "group": "Marine Shellfish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 375,
+      "proteinGPer100g": 18.54,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 0.78
+    },
+    {
+      "code": "F005",
+      "name": "Lotus root",
+      "group": "Roots and Tubers",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 332,
+      "proteinGPer100g": 1.94,
+      "carbsGPer100g": 14.67,
+      "fatGPer100g": 0.93
+    },
+    {
+      "code": "P033",
+      "name": "Maagaa",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 366,
+      "proteinGPer100g": 20.11,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 0.67
+    },
+    {
+      "code": "G027",
+      "name": "Mace",
+      "group": "Condiments and Spices",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1488,
+      "proteinGPer100g": 6.24,
+      "carbsGPer100g": 26.51,
+      "fatGPer100g": 24.41
+    },
+    {
+      "code": "P034",
+      "name": "Mackerel",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 423,
+      "proteinGPer100g": 21.51,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 1.53
+    },
+    {
+      "code": "A006",
+      "name": "Maize, dry",
+      "group": "Cereals and Millets",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1398,
+      "proteinGPer100g": 8.8,
+      "carbsGPer100g": 64.77,
+      "fatGPer100g": 3.77
+    },
+    {
+      "code": "A007",
+      "name": "Maize, tender, local",
+      "group": "Cereals and Millets",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 502,
+      "proteinGPer100g": 3.57,
+      "carbsGPer100g": 22.69,
+      "fatGPer100g": 1.4
+    },
+    {
+      "code": "A008",
+      "name": "Maize, tender, sweet",
+      "group": "Cereals and Millets",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 405,
+      "proteinGPer100g": 4.16,
+      "carbsGPer100g": 16.42,
+      "fatGPer100g": 1.35
+    },
+    {
+      "code": "P035",
+      "name": "Manda clathi",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 398,
+      "proteinGPer100g": 21.27,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 1
+    },
+    {
+      "code": "G015",
+      "name": "Mango ginger",
+      "group": "Condiments and Spices",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 177,
+      "proteinGPer100g": 1.45,
+      "carbsGPer100g": 6.98,
+      "fatGPer100g": 0.7
+    },
+    {
+      "code": "D057",
+      "name": "Mango, green, raw",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 205,
+      "proteinGPer100g": 0.69,
+      "carbsGPer100g": 10.59,
+      "fatGPer100g": 0.08
+    },
+    {
+      "code": "E036",
+      "name": "Mango, ripe, banganapalli",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 175,
+      "proteinGPer100g": 0.54,
+      "carbsGPer100g": 8.18,
+      "fatGPer100g": 0.55
+    },
+    {
+      "code": "E037",
+      "name": "Mango, ripe, gulabkhas",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 209,
+      "proteinGPer100g": 0.52,
+      "carbsGPer100g": 10.32,
+      "fatGPer100g": 0.53
+    },
+    {
+      "code": "E038",
+      "name": "Mango, ripe, himsagar",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 187,
+      "proteinGPer100g": 0.46,
+      "carbsGPer100g": 9.03,
+      "fatGPer100g": 0.54
+    },
+    {
+      "code": "E039",
+      "name": "Mango, ripe, kesar",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 231,
+      "proteinGPer100g": 0.54,
+      "carbsGPer100g": 11.36,
+      "fatGPer100g": 0.57
+    },
+    {
+      "code": "E040",
+      "name": "Mango, ripe, neelam",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 178,
+      "proteinGPer100g": 0.68,
+      "carbsGPer100g": 8.21,
+      "fatGPer100g": 0.55
+    },
+    {
+      "code": "E041",
+      "name": "Mango, ripe, paheri",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 188,
+      "proteinGPer100g": 0.68,
+      "carbsGPer100g": 8.67,
+      "fatGPer100g": 0.58
+    },
+    {
+      "code": "E042",
+      "name": "Mango, ripe, totapari",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 248,
+      "proteinGPer100g": 0.41,
+      "carbsGPer100g": 12.75,
+      "fatGPer100g": 0.49
+    },
+    {
+      "code": "E043",
+      "name": "Mangosteen",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 219,
+      "proteinGPer100g": 0.63,
+      "carbsGPer100g": 11.41,
+      "fatGPer100g": 0.24
+    },
+    {
+      "code": "E044",
+      "name": "Manila tamarind",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 342,
+      "proteinGPer100g": 3.56,
+      "carbsGPer100g": 13.54,
+      "fatGPer100g": 1.14
+    },
+    {
+      "code": "P036",
+      "name": "Matha",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 389,
+      "proteinGPer100g": 21.17,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 0.79
+    },
+    {
+      "code": "P037",
+      "name": "Milk fish",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 442,
+      "proteinGPer100g": 23.66,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 1.09
+    },
+    {
+      "code": "L001",
+      "name": "Milk, whole, Buffalo",
+      "group": "Milk and Milk Products",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 449,
+      "proteinGPer100g": 3.68,
+      "carbsGPer100g": 8.39,
+      "fatGPer100g": 6.58
+    },
+    {
+      "code": "L002",
+      "name": "Milk, whole, Cow",
+      "group": "Milk and Milk Products",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 305,
+      "proteinGPer100g": 3.26,
+      "carbsGPer100g": 4.94,
+      "fatGPer100g": 4.48
+    },
+    {
+      "code": "G016",
+      "name": "Mint leaves",
+      "group": "Condiments and Spices",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 155,
+      "proteinGPer100g": 4.66,
+      "carbsGPer100g": 2.39,
+      "fatGPer100g": 0.65
+    },
+    {
+      "code": "O046",
+      "name": "Mithun, chops",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 536,
+      "proteinGPer100g": 18.19,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 6.12
+    },
+    {
+      "code": "O047",
+      "name": "Mithun, round (leg)",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 485,
+      "proteinGPer100g": 19.61,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 4.1
+    },
+    {
+      "code": "O045",
+      "name": "Mithun, shoulder",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 736,
+      "proteinGPer100g": 19.05,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 11.14
+    },
+    {
+      "code": "P038",
+      "name": "Moon fish",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 526,
+      "proteinGPer100g": 20.74,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 4.69
+    },
+    {
+      "code": "B016",
+      "name": "Moth bean",
+      "group": "Grain Legumes",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1291,
+      "proteinGPer100g": 19.75,
+      "carbsGPer100g": 52.09,
+      "fatGPer100g": 1.76
+    },
+    {
+      "code": "Q005",
+      "name": "Mud crab",
+      "group": "Marine Shellfish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 190,
+      "proteinGPer100g": 10,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 0.55
+    },
+    {
+      "code": "P039",
+      "name": "Mullet",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 393,
+      "proteinGPer100g": 20.23,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 1.32
+    },
+    {
+      "code": "P040",
+      "name": "Mural",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 345,
+      "proteinGPer100g": 19.04,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 0.58
+    },
+    {
+      "code": "E045",
+      "name": "Musk melon, orange flesh",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 97,
+      "proteinGPer100g": 0.42,
+      "carbsGPer100g": 4.24,
+      "fatGPer100g": 0.35
+    },
+    {
+      "code": "E046",
+      "name": "Musk melon, yellow flesh",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 116,
+      "proteinGPer100g": 0.53,
+      "carbsGPer100g": 5.4,
+      "fatGPer100g": 0.26
+    },
+    {
+      "code": "C026",
+      "name": "Mustard leaves",
+      "group": "Green Leafy Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 127,
+      "proteinGPer100g": 3.52,
+      "carbsGPer100g": 2.41,
+      "fatGPer100g": 0.51
+    },
+    {
+      "code": "T006",
+      "name": "Mustard oil",
+      "group": "Edible Oils and Fats",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 0,
+      "proteinGPer100g": 0,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 100
+    },
+    {
+      "code": "H013",
+      "name": "Mustard seeds",
+      "group": "Nuts and Oil Seeds",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 2132,
+      "proteinGPer100g": 19.51,
+      "carbsGPer100g": 16.8,
+      "fatGPer100g": 40.19
+    },
+    {
+      "code": "P041",
+      "name": "Myil meen",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 410,
+      "proteinGPer100g": 22.89,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 0.56
+    },
+    {
+      "code": "P042",
+      "name": "Nalla bontha",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 364,
+      "proteinGPer100g": 19.82,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 0.72
+    },
+    {
+      "code": "P043",
+      "name": "Narba",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 432,
+      "proteinGPer100g": 21.95,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 1.6
+    },
+    {
+      "code": "H015",
+      "name": "Niger seeds, black",
+      "group": "Nuts and Oil Seeds",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 2144,
+      "proteinGPer100g": 18.92,
+      "carbsGPer100g": 22.98,
+      "fatGPer100g": 38.61
+    },
+    {
+      "code": "H016",
+      "name": "Niger seeds, gray",
+      "group": "Nuts and Oil Seeds",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 2128,
+      "proteinGPer100g": 18.34,
+      "carbsGPer100g": 20.59,
+      "fatGPer100g": 39.53
+    },
+    {
+      "code": "G028",
+      "name": "Nutmeg",
+      "group": "Condiments and Spices",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1940,
+      "proteinGPer100g": 6.3,
+      "carbsGPer100g": 27.64,
+      "fatGPer100g": 36.52
+    },
+    {
+      "code": "R003",
+      "name": "Octopus",
+      "group": "Marine Mollusks",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 334,
+      "proteinGPer100g": 14.71,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 1.12
+    },
+    {
+      "code": "G029",
+      "name": "Omum",
+      "group": "Condiments and Spices",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1495,
+      "proteinGPer100g": 15.89,
+      "carbsGPer100g": 24.53,
+      "fatGPer100g": 21.11
+    },
+    {
+      "code": "G017",
+      "name": "Onion, big",
+      "group": "Condiments and Spices",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 201,
+      "proteinGPer100g": 1.5,
+      "carbsGPer100g": 9.56,
+      "fatGPer100g": 0.24
+    },
+    {
+      "code": "G018",
+      "name": "Onion, small",
+      "group": "Condiments and Spices",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 237,
+      "proteinGPer100g": 1.82,
+      "carbsGPer100g": 11.58,
+      "fatGPer100g": 0.16
+    },
+    {
+      "code": "D058",
+      "name": "Onion, stalk",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 107,
+      "proteinGPer100g": 2.07,
+      "carbsGPer100g": 2.99,
+      "fatGPer100g": 0.26
+    },
+    {
+      "code": "E047",
+      "name": "Orange, pulp",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 156,
+      "proteinGPer100g": 0.7,
+      "carbsGPer100g": 7.92,
+      "fatGPer100g": 0.13
+    },
+    {
+      "code": "Q006",
+      "name": "Oyster",
+      "group": "Marine Shellfish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 252,
+      "proteinGPer100g": 9.51,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 2.44
+    },
+    {
+      "code": "J004",
+      "name": "Oyster mushroom, dried",
+      "group": "Mushrooms",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1019,
+      "proteinGPer100g": 19.04,
+      "carbsGPer100g": 33.07,
+      "fatGPer100g": 2.86
+    },
+    {
+      "code": "P044",
+      "name": "Paarai",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 435,
+      "proteinGPer100g": 21.58,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 1.84
+    },
+    {
+      "code": "P045",
+      "name": "Padayappa",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 360,
+      "proteinGPer100g": 19.7,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 0.69
+    },
+    {
+      "code": "C027",
+      "name": "Pak Choi leaves",
+      "group": "Green Leafy Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 67,
+      "proteinGPer100g": 1.41,
+      "carbsGPer100g": 1.78,
+      "fatGPer100g": 0.25
+    },
+    {
+      "code": "P046",
+      "name": "Pali kora",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 394,
+      "proteinGPer100g": 19.25,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 1.81
+    },
+    {
+      "code": "E048",
+      "name": "Palm fruit, tender",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 101,
+      "proteinGPer100g": 0.5,
+      "carbsGPer100g": 4.92,
+      "fatGPer100g": 0.12
+    },
+    {
+      "code": "T007",
+      "name": "Palm oil",
+      "group": "Edible Oils and Fats",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 0,
+      "proteinGPer100g": 0,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 100
+    },
+    {
+      "code": "P047",
+      "name": "Pambada",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 537,
+      "proteinGPer100g": 21.95,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 4.44
+    },
+    {
+      "code": "P048",
+      "name": "Pandukopa",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 360,
+      "proteinGPer100g": 19.73,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 0.65
+    },
+    {
+      "code": "L003",
+      "name": "Paneer",
+      "group": "Milk and Milk Products",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1079,
+      "proteinGPer100g": 18.86,
+      "carbsGPer100g": 12.41,
+      "fatGPer100g": 14.78
+    },
+    {
+      "code": "S005",
+      "name": "Pangas",
+      "group": "Fresh Water Fish and Shellfish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 852,
+      "proteinGPer100g": 17.12,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 16.77
+    },
+    {
+      "code": "D059",
+      "name": "Papaya, raw",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 100,
+      "proteinGPer100g": 0.5,
+      "carbsGPer100g": 4.4,
+      "fatGPer100g": 0.23
+    },
+    {
+      "code": "E049",
+      "name": "Papaya, ripe",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 100,
+      "proteinGPer100g": 0.42,
+      "carbsGPer100g": 4.61,
+      "fatGPer100g": 0.16
+    },
+    {
+      "code": "P049",
+      "name": "Parava",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 467,
+      "proteinGPer100g": 21.5,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 2.74
+    },
+    {
+      "code": "P050",
+      "name": "Parcus",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 361,
+      "proteinGPer100g": 19.87,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 0.62
+    },
+    {
+      "code": "P051",
+      "name": "Parrot fish",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 375,
+      "proteinGPer100g": 20.82,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 0.57
+    },
+    {
+      "code": "C028",
+      "name": "Parsley",
+      "group": "Green Leafy Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 305,
+      "proteinGPer100g": 5.55,
+      "carbsGPer100g": 9.43,
+      "fatGPer100g": 1.14
+    },
+    {
+      "code": "D060",
+      "name": "Parwar",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 101,
+      "proteinGPer100g": 1.4,
+      "carbsGPer100g": 3.54,
+      "fatGPer100g": 0.3
+    },
+    {
+      "code": "E050",
+      "name": "Peach",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 168,
+      "proteinGPer100g": 0.86,
+      "carbsGPer100g": 7.82,
+      "fatGPer100g": 0.37
+    },
+    {
+      "code": "E051",
+      "name": "Pear",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 157,
+      "proteinGPer100g": 0.36,
+      "carbsGPer100g": 8.09,
+      "fatGPer100g": 0.27
+    },
+    {
+      "code": "B017",
+      "name": "Peas, dry",
+      "group": "Grain Legumes",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1269,
+      "proteinGPer100g": 20.43,
+      "carbsGPer100g": 48.93,
+      "fatGPer100g": 1.89
+    },
+    {
+      "code": "D061",
+      "name": "Peas, fresh",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 340,
+      "proteinGPer100g": 7.25,
+      "carbsGPer100g": 11.88,
+      "fatGPer100g": 0.13
+    },
+    {
+      "code": "G031",
+      "name": "Pepper, black",
+      "group": "Condiments and Spices",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 910,
+      "proteinGPer100g": 10.12,
+      "carbsGPer100g": 36.22,
+      "fatGPer100g": 2.74
+    },
+    {
+      "code": "P052",
+      "name": "Perinkilichai",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 387,
+      "proteinGPer100g": 20.89,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 0.87
+    },
+    {
+      "code": "E052",
+      "name": "Phalsa",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 299,
+      "proteinGPer100g": 1.66,
+      "carbsGPer100g": 15.09,
+      "fatGPer100g": 0.14
+    },
+    {
+      "code": "P053",
+      "name": "Phopat",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 424,
+      "proteinGPer100g": 22.05,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 1.33
+    },
+    {
+      "code": "N014",
+      "name": "Pigeon, meat, with skin",
+      "group": "Poultry",
+      "tags": "nonveg",
+      "energyKjPer100g": 528,
+      "proteinGPer100g": 17.94,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 6.03
+    },
+    {
+      "code": "H017",
+      "name": "Pine seed",
+      "group": "Nuts and Oil Seeds",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 2486,
+      "proteinGPer100g": 12.55,
+      "carbsGPer100g": 26.77,
+      "fatGPer100g": 48.79
+    },
+    {
+      "code": "E053",
+      "name": "Pineapple",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 180,
+      "proteinGPer100g": 0.52,
+      "carbsGPer100g": 9.42,
+      "fatGPer100g": 0.16
+    },
+    {
+      "code": "G030",
+      "name": "Pippali",
+      "group": "Condiments and Spices",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 906,
+      "proteinGPer100g": 10.53,
+      "carbsGPer100g": 35.7,
+      "fatGPer100g": 2.27
+    },
+    {
+      "code": "P054",
+      "name": "Piranha",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 549,
+      "proteinGPer100g": 20.46,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 5.43
+    },
+    {
+      "code": "H018",
+      "name": "Pistachio nuts",
+      "group": "Nuts and Oil Seeds",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 2257,
+      "proteinGPer100g": 23.35,
+      "carbsGPer100g": 15.82,
+      "fatGPer100g": 42.49
+    },
+    {
+      "code": "D062",
+      "name": "Plantain, flower",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 89,
+      "proteinGPer100g": 1.47,
+      "carbsGPer100g": 2.15,
+      "fatGPer100g": 0.63
+    },
+    {
+      "code": "D063",
+      "name": "Plantain, green",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 334,
+      "proteinGPer100g": 1.18,
+      "carbsGPer100g": 17.58,
+      "fatGPer100g": 0.23
+    },
+    {
+      "code": "D064",
+      "name": "Plantain, stem",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 165,
+      "proteinGPer100g": 0.35,
+      "carbsGPer100g": 8.64,
+      "fatGPer100g": 0.16
+    },
+    {
+      "code": "E054",
+      "name": "Plum",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 238,
+      "proteinGPer100g": 0.64,
+      "carbsGPer100g": 12.1,
+      "fatGPer100g": 0.4
+    },
+    {
+      "code": "E055",
+      "name": "Pomegranate, maroon seeds",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 229,
+      "proteinGPer100g": 1.33,
+      "carbsGPer100g": 11.58,
+      "fatGPer100g": 0.15
+    },
+    {
+      "code": "P055",
+      "name": "Pomfret, black",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 515,
+      "proteinGPer100g": 18.91,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 4.83
+    },
+    {
+      "code": "P056",
+      "name": "Pomfret, snub nose",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 375,
+      "proteinGPer100g": 21.05,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 0.46
+    },
+    {
+      "code": "P057",
+      "name": "Pomfret, white",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 513,
+      "proteinGPer100g": 19.02,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 5.12
+    },
+    {
+      "code": "C029",
+      "name": "Ponnaganni",
+      "group": "Green Leafy Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 213,
+      "proteinGPer100g": 5.29,
+      "carbsGPer100g": 5.17,
+      "fatGPer100g": 0.71
+    },
+    {
+      "code": "G032",
+      "name": "Poppy seeds",
+      "group": "Condiments and Spices",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1768,
+      "proteinGPer100g": 20.31,
+      "carbsGPer100g": 12.37,
+      "fatGPer100g": 30.38
+    },
+    {
+      "code": "O049",
+      "name": "Pork, chops",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 748,
+      "proteinGPer100g": 19.41,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 11.3
+    },
+    {
+      "code": "O050",
+      "name": "Pork, ham",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 1006,
+      "proteinGPer100g": 18.83,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 18.55
+    },
+    {
+      "code": "O052",
+      "name": "Pork, heart",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 457,
+      "proteinGPer100g": 16.31,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 4.87
+    },
+    {
+      "code": "O056",
+      "name": "Pork, kidneys",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 379,
+      "proteinGPer100g": 14.35,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 3.65
+    },
+    {
+      "code": "O053",
+      "name": "Pork, liver",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 484,
+      "proteinGPer100g": 19.89,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 3.94
+    },
+    {
+      "code": "O051",
+      "name": "Pork, lungs",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 358,
+      "proteinGPer100g": 15.13,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 2.74
+    },
+    {
+      "code": "O048",
+      "name": "Pork, shoulder",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 993,
+      "proteinGPer100g": 17.41,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 18.83
+    },
+    {
+      "code": "O055",
+      "name": "Pork, spleen",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 357,
+      "proteinGPer100g": 15.13,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 2.71
+    },
+    {
+      "code": "O054",
+      "name": "Pork, stomach",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 550,
+      "proteinGPer100g": 15.36,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 7.81
+    },
+    {
+      "code": "O057",
+      "name": "Pork, tube (small intestine)",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 587,
+      "proteinGPer100g": 14.96,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 8.98
+    },
+    {
+      "code": "F006",
+      "name": "Potato, brown skin, big",
+      "group": "Roots and Tubers",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 292,
+      "proteinGPer100g": 1.54,
+      "carbsGPer100g": 14.89,
+      "fatGPer100g": 0.23
+    },
+    {
+      "code": "F007",
+      "name": "Potato, brown skin, small",
+      "group": "Roots and Tubers",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 255,
+      "proteinGPer100g": 1.35,
+      "carbsGPer100g": 12.9,
+      "fatGPer100g": 0.22
+    },
+    {
+      "code": "F008",
+      "name": "Potato, red skin",
+      "group": "Roots and Tubers",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 306,
+      "proteinGPer100g": 1.83,
+      "carbsGPer100g": 15.43,
+      "fatGPer100g": 0.22
+    },
+    {
+      "code": "N006",
+      "name": "Poultry, chicken, gizzard",
+      "group": "Poultry",
+      "tags": "nonveg",
+      "energyKjPer100g": 386,
+      "proteinGPer100g": 18.22,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 2.07
+    },
+    {
+      "code": "N005",
+      "name": "Poultry, chicken, liver",
+      "group": "Poultry",
+      "tags": "nonveg",
+      "energyKjPer100g": 518,
+      "proteinGPer100g": 21.57,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 4.08
+    },
+    {
+      "code": "P058",
+      "name": "Pranel",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 405,
+      "proteinGPer100g": 19.69,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 1.89
+    },
+    {
+      "code": "S008",
+      "name": "Prawns, big",
+      "group": "Fresh Water Fish and Shellfish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 380,
+      "proteinGPer100g": 19.24,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 0.52
+    },
+    {
+      "code": "S009",
+      "name": "Prawns, small",
+      "group": "Fresh Water Fish and Shellfish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 297,
+      "proteinGPer100g": 13.07,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 0.78
+    },
+    {
+      "code": "P059",
+      "name": "Pulli paarai",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 399,
+      "proteinGPer100g": 20.06,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 1.55
+    },
+    {
+      "code": "E056",
+      "name": "Pummelo",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 210,
+      "proteinGPer100g": 0.68,
+      "carbsGPer100g": 10.64,
+      "fatGPer100g": 0.42
+    },
+    {
+      "code": "C030",
+      "name": "Pumpkin leaves, tender",
+      "group": "Green Leafy Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 185,
+      "proteinGPer100g": 4.21,
+      "carbsGPer100g": 4.75,
+      "fatGPer100g": 0.74
+    },
+    {
+      "code": "D065",
+      "name": "Pumpkin, green, cylindrical",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 103,
+      "proteinGPer100g": 0.87,
+      "carbsGPer100g": 4.22,
+      "fatGPer100g": 0.18
+    },
+    {
+      "code": "D066",
+      "name": "Pumpkin, orange, round",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 97,
+      "proteinGPer100g": 0.84,
+      "carbsGPer100g": 4,
+      "fatGPer100g": 0.16
+    },
+    {
+      "code": "N015",
+      "name": "Quail, meat, skinless",
+      "group": "Poultry",
+      "tags": "nonveg",
+      "energyKjPer100g": 576,
+      "proteinGPer100g": 20.92,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 5.95
+    },
+    {
+      "code": "P060",
+      "name": "Queen fish",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 400,
+      "proteinGPer100g": 20.97,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 1.17
+    },
+    {
+      "code": "A009",
+      "name": "Quinoa",
+      "group": "Cereals and Millets",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1374,
+      "proteinGPer100g": 13.11,
+      "carbsGPer100g": 53.65,
+      "fatGPer100g": 5.5
+    },
+    {
+      "code": "P061",
+      "name": "Raai fish",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 430,
+      "proteinGPer100g": 21.61,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 1.69
+    },
+    {
+      "code": "P062",
+      "name": "Raai vanthu",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 410,
+      "proteinGPer100g": 19.39,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 2.17
+    },
+    {
+      "code": "O062",
+      "name": "Rabbit, chops",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 565,
+      "proteinGPer100g": 22.61,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 4.88
+    },
+    {
+      "code": "O063",
+      "name": "Rabbit, leg",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 584,
+      "proteinGPer100g": 21.31,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 5.99
+    },
+    {
+      "code": "O061",
+      "name": "Rabbit, shoulder",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 635,
+      "proteinGPer100g": 20.01,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 7.96
+    },
+    {
+      "code": "C031",
+      "name": "Radish leaves",
+      "group": "Green Leafy Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 109,
+      "proteinGPer100g": 2.22,
+      "carbsGPer100g": 2.77,
+      "fatGPer100g": 0.51
+    },
+    {
+      "code": "F009",
+      "name": "Radish, elongate, red skin",
+      "group": "Roots and Tubers",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 134,
+      "proteinGPer100g": 0.67,
+      "carbsGPer100g": 6.71,
+      "fatGPer100g": 0.13
+    },
+    {
+      "code": "F010",
+      "name": "Radish, elongate, white skin",
+      "group": "Roots and Tubers",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 135,
+      "proteinGPer100g": 0.77,
+      "carbsGPer100g": 6.56,
+      "fatGPer100g": 0.15
+    },
+    {
+      "code": "F011",
+      "name": "Radish, round, red skin",
+      "group": "Roots and Tubers",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 130,
+      "proteinGPer100g": 0.89,
+      "carbsGPer100g": 6.07,
+      "fatGPer100g": 0.16
+    },
+    {
+      "code": "F012",
+      "name": "Radish, round, white skin",
+      "group": "Roots and Tubers",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 129,
+      "proteinGPer100g": 0.8,
+      "carbsGPer100g": 6.13,
+      "fatGPer100g": 0.14
+    },
+    {
+      "code": "A010",
+      "name": "Ragi",
+      "group": "Cereals and Millets",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1342,
+      "proteinGPer100g": 7.16,
+      "carbsGPer100g": 66.82,
+      "fatGPer100g": 1.92
+    },
+    {
+      "code": "E057",
+      "name": "Raisins, dried, black",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1279,
+      "proteinGPer100g": 2.57,
+      "carbsGPer100g": 71.29,
+      "fatGPer100g": 0.34
+    },
+    {
+      "code": "E058",
+      "name": "Raisins, dried, golden",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1241,
+      "proteinGPer100g": 2.76,
+      "carbsGPer100g": 68.79,
+      "fatGPer100g": 0.35
+    },
+    {
+      "code": "B018",
+      "name": "Rajmah, black",
+      "group": "Grain Legumes",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1247,
+      "proteinGPer100g": 19.01,
+      "carbsGPer100g": 49.59,
+      "fatGPer100g": 1.62
+    },
+    {
+      "code": "B019",
+      "name": "Rajmah, brown",
+      "group": "Grain Legumes",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1245,
+      "proteinGPer100g": 19.5,
+      "carbsGPer100g": 48.83,
+      "fatGPer100g": 1.68
+    },
+    {
+      "code": "B020",
+      "name": "Rajmah, red",
+      "group": "Grain Legumes",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1252,
+      "proteinGPer100g": 19.91,
+      "carbsGPer100g": 48.61,
+      "fatGPer100g": 1.77
+    },
+    {
+      "code": "E059",
+      "name": "Rambutan",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 306,
+      "proteinGPer100g": 0.68,
+      "carbsGPer100g": 16.84,
+      "fatGPer100g": 0.16
+    },
+    {
+      "code": "P063",
+      "name": "Rani",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 377,
+      "proteinGPer100g": 18.83,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 1.49
+    },
+    {
+      "code": "P064",
+      "name": "Ray fish, bow head, spotted",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 349,
+      "proteinGPer100g": 19.03,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 0.7
+    },
+    {
+      "code": "B021",
+      "name": "Red gram, dal",
+      "group": "Grain Legumes",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1384,
+      "proteinGPer100g": 21.7,
+      "carbsGPer100g": 55.23,
+      "fatGPer100g": 1.56
+    },
+    {
+      "code": "D067",
+      "name": "Red gram, tender, fresh",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 520,
+      "proteinGPer100g": 8.09,
+      "carbsGPer100g": 19.46,
+      "fatGPer100g": 0.92
+    },
+    {
+      "code": "B022",
+      "name": "Red gram, whole",
+      "group": "Grain Legumes",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1146,
+      "proteinGPer100g": 20.47,
+      "carbsGPer100g": 42.48,
+      "fatGPer100g": 1.38
+    },
+    {
+      "code": "P065",
+      "name": "Red snapper",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 437,
+      "proteinGPer100g": 22.79,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 1.34
+    },
+    {
+      "code": "P066",
+      "name": "Red snapper, small",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 451,
+      "proteinGPer100g": 21.5,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 2.3
+    },
+    {
+      "code": "T008",
+      "name": "Rice bran oil",
+      "group": "Edible Oils and Fats",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 0,
+      "proteinGPer100g": 0,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 100
+    },
+    {
+      "code": "A011",
+      "name": "Rice flakes",
+      "group": "Cereals and Millets",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1480,
+      "proteinGPer100g": 7.44,
+      "carbsGPer100g": 76.75,
+      "fatGPer100g": 1.14
+    },
+    {
+      "code": "A012",
+      "name": "Rice puffed",
+      "group": "Cereals and Millets",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1514,
+      "proteinGPer100g": 7.47,
+      "carbsGPer100g": 77.68,
+      "fatGPer100g": 1.62
+    },
+    {
+      "code": "A014",
+      "name": "Rice, parboiled, milled",
+      "group": "Cereals and Millets",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1471,
+      "proteinGPer100g": 7.81,
+      "carbsGPer100g": 77.16,
+      "fatGPer100g": 0.55
+    },
+    {
+      "code": "A013",
+      "name": "Rice, raw, brown",
+      "group": "Cereals and Millets",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1480,
+      "proteinGPer100g": 9.16,
+      "carbsGPer100g": 74.8,
+      "fatGPer100g": 1.24
+    },
+    {
+      "code": "A015",
+      "name": "Rice, raw, milled",
+      "group": "Cereals and Millets",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1491,
+      "proteinGPer100g": 7.94,
+      "carbsGPer100g": 78.24,
+      "fatGPer100g": 0.52
+    },
+    {
+      "code": "B023",
+      "name": "Ricebean",
+      "group": "Grain Legumes",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1265,
+      "proteinGPer100g": 19.97,
+      "carbsGPer100g": 51.26,
+      "fatGPer100g": 0.74
+    },
+    {
+      "code": "D068",
+      "name": "Ridge gourd",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 55,
+      "proteinGPer100g": 0.91,
+      "carbsGPer100g": 1.72,
+      "fatGPer100g": 0.14
+    },
+    {
+      "code": "D069",
+      "name": "Ridge gourd, smooth skin",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 64,
+      "proteinGPer100g": 0.98,
+      "carbsGPer100g": 2.24,
+      "fatGPer100g": 0.13
+    },
+    {
+      "code": "S006",
+      "name": "Rohu",
+      "group": "Fresh Water Fish and Shellfish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 428,
+      "proteinGPer100g": 19.71,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 2.39
+    },
+    {
+      "code": "C032",
+      "name": "Rumex leaves",
+      "group": "Green Leafy Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 82,
+      "proteinGPer100g": 1.62,
+      "carbsGPer100g": 2.33,
+      "fatGPer100g": 0.33
+    },
+    {
+      "code": "P067",
+      "name": "Sadaya",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 462,
+      "proteinGPer100g": 20.68,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 2.97
+    },
+    {
+      "code": "T009",
+      "name": "Safflower oil",
+      "group": "Edible Oils and Fats",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 0,
+      "proteinGPer100g": 0,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 100.01
+    },
+    {
+      "code": "T010",
+      "name": "Safflower oil (blended)",
+      "group": "Edible Oils and Fats",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 0,
+      "proteinGPer100g": 0,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 100
+    },
+    {
+      "code": "H019",
+      "name": "Safflower seeds",
+      "group": "Nuts and Oil Seeds",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1981,
+      "proteinGPer100g": 17.66,
+      "carbsGPer100g": 30.18,
+      "fatGPer100g": 30.87
+    },
+    {
+      "code": "P068",
+      "name": "Salmon",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 721,
+      "proteinGPer100g": 20.97,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 9.86
+    },
+    {
+      "code": "A016",
+      "name": "Samai",
+      "group": "Cereals and Millets",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1449,
+      "proteinGPer100g": 10.13,
+      "carbsGPer100g": 65.55,
+      "fatGPer100g": 3.89
+    },
+    {
+      "code": "P069",
+      "name": "Sangada",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 443,
+      "proteinGPer100g": 20.26,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 2.67
+    },
+    {
+      "code": "P070",
+      "name": "Sankata paarai",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 434,
+      "proteinGPer100g": 21.87,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 1.68
+    },
+    {
+      "code": "E060",
+      "name": "Sapota",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 307,
+      "proteinGPer100g": 0.92,
+      "carbsGPer100g": 13.9,
+      "fatGPer100g": 1.26
+    },
+    {
+      "code": "P071",
+      "name": "Sardine",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 637,
+      "proteinGPer100g": 17.91,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 8.99
+    },
+    {
+      "code": "P072",
+      "name": "Shark",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 398,
+      "proteinGPer100g": 21.6,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 0.83
+    },
+    {
+      "code": "P073",
+      "name": "Shark, hammer head",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 432,
+      "proteinGPer100g": 23.4,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 0.8
+    },
+    {
+      "code": "P074",
+      "name": "Shark, spotted",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 384,
+      "proteinGPer100g": 20.95,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 0.75
+    },
+    {
+      "code": "O017",
+      "name": "Sheep, brain",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 492,
+      "proteinGPer100g": 13.05,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 7.29
+    },
+    {
+      "code": "O015",
+      "name": "Sheep, chops",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 496,
+      "proteinGPer100g": 18,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 5.15
+    },
+    {
+      "code": "O020",
+      "name": "Sheep, heart",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 445,
+      "proteinGPer100g": 18.19,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 3.66
+    },
+    {
+      "code": "O024",
+      "name": "Sheep, kidneys",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 384,
+      "proteinGPer100g": 16.22,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 2.92
+    },
+    {
+      "code": "O016",
+      "name": "Sheep, leg",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 686,
+      "proteinGPer100g": 21.42,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 8.69
+    },
+    {
+      "code": "O021",
+      "name": "Sheep, liver",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 559,
+      "proteinGPer100g": 22.26,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 4.87
+    },
+    {
+      "code": "O019",
+      "name": "Sheep, lungs",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 363,
+      "proteinGPer100g": 16.12,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 2.41
+    },
+    {
+      "code": "O014",
+      "name": "Sheep, shoulder",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 840,
+      "proteinGPer100g": 18.24,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 14.31
+    },
+    {
+      "code": "O023",
+      "name": "Sheep, spleen",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 384,
+      "proteinGPer100g": 16.02,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 3.02
+    },
+    {
+      "code": "O018",
+      "name": "Sheep, tongue",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 783,
+      "proteinGPer100g": 16.61,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 13.53
+    },
+    {
+      "code": "O022",
+      "name": "Sheep, tripe",
+      "group": "Animal Meat",
+      "tags": "nonveg",
+      "energyKjPer100g": 435,
+      "proteinGPer100g": 16.76,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 4.05
+    },
+    {
+      "code": "P075",
+      "name": "Shelavu",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 446,
+      "proteinGPer100g": 22.46,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 1.74
+    },
+    {
+      "code": "J003",
+      "name": "Shiitake mushroom, fresh",
+      "group": "Mushrooms",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 243,
+      "proteinGPer100g": 3.19,
+      "carbsGPer100g": 8.98,
+      "fatGPer100g": 0.76
+    },
+    {
+      "code": "P076",
+      "name": "Silan",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 633,
+      "proteinGPer100g": 22.72,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 6.68
+    },
+    {
+      "code": "P077",
+      "name": "Silk fish",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 408,
+      "proteinGPer100g": 20.65,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 1.53
+    },
+    {
+      "code": "P078",
+      "name": "Silver carp",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 555,
+      "proteinGPer100g": 21.71,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 5.17
+    },
+    {
+      "code": "D071",
+      "name": "Snake gourd, long, dark green",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 50,
+      "proteinGPer100g": 0.89,
+      "carbsGPer100g": 1.23,
+      "fatGPer100g": 0.25
+    },
+    {
+      "code": "D070",
+      "name": "Snake gourd, long, pale green",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 52,
+      "proteinGPer100g": 0.98,
+      "carbsGPer100g": 1.27,
+      "fatGPer100g": 0.25
+    },
+    {
+      "code": "D072",
+      "name": "Snake gourd, short",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 61,
+      "proteinGPer100g": 0.54,
+      "carbsGPer100g": 2.15,
+      "fatGPer100g": 0.26
+    },
+    {
+      "code": "P079",
+      "name": "Sole fish",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 367,
+      "proteinGPer100g": 19.05,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 1.18
+    },
+    {
+      "code": "E061",
+      "name": "Soursop",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 260,
+      "proteinGPer100g": 0.74,
+      "carbsGPer100g": 11.94,
+      "fatGPer100g": 0.94
+    },
+    {
+      "code": "B024",
+      "name": "Soya bean, brown",
+      "group": "Grain Legumes",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1596,
+      "proteinGPer100g": 35.58,
+      "carbsGPer100g": 12.79,
+      "fatGPer100g": 19.82
+    },
+    {
+      "code": "B025",
+      "name": "Soya bean, white",
+      "group": "Grain Legumes",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1579,
+      "proteinGPer100g": 37.8,
+      "carbsGPer100g": 10.16,
+      "fatGPer100g": 19.42
+    },
+    {
+      "code": "T011",
+      "name": "Soyabean oil",
+      "group": "Edible Oils and Fats",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 0,
+      "proteinGPer100g": 0,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 100
+    },
+    {
+      "code": "C033",
+      "name": "Spinach",
+      "group": "Green Leafy Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 102,
+      "proteinGPer100g": 2.14,
+      "carbsGPer100g": 2.05,
+      "fatGPer100g": 0.64
+    },
+    {
+      "code": "R004",
+      "name": "Squid, black",
+      "group": "Marine Mollusks",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 335,
+      "proteinGPer100g": 16.1,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 1.07
+    },
+    {
+      "code": "R005",
+      "name": "Squid, hard shell",
+      "group": "Marine Mollusks",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 320,
+      "proteinGPer100g": 16.82,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 0.93
+    },
+    {
+      "code": "R006",
+      "name": "Squid, red",
+      "group": "Marine Mollusks",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 329,
+      "proteinGPer100g": 16.25,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 1.44
+    },
+    {
+      "code": "R007",
+      "name": "Squid, white, small",
+      "group": "Marine Mollusks",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 353,
+      "proteinGPer100g": 17.41,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 1.15
+    },
+    {
+      "code": "E062",
+      "name": "Star fruit",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 110,
+      "proteinGPer100g": 0.79,
+      "carbsGPer100g": 4.51,
+      "fatGPer100g": 0.39
+    },
+    {
+      "code": "P080",
+      "name": "Stingray",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 408,
+      "proteinGPer100g": 23.98,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 0.68
+    },
+    {
+      "code": "E063",
+      "name": "Strawberry",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 103,
+      "proteinGPer100g": 0.97,
+      "carbsGPer100g": 3.4,
+      "fatGPer100g": 0.56
+    },
+    {
+      "code": "I002",
+      "name": "Sugarcane, juice",
+      "group": "Sugars",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 242,
+      "proteinGPer100g": 0.16,
+      "carbsGPer100g": 13.11,
+      "fatGPer100g": 0.4
+    },
+    {
+      "code": "T012",
+      "name": "Sunflower oil",
+      "group": "Edible Oils and Fats",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 0,
+      "proteinGPer100g": 0,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 100
+    },
+    {
+      "code": "H020",
+      "name": "Sunflower seeds",
+      "group": "Nuts and Oil Seeds",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 2453,
+      "proteinGPer100g": 23.53,
+      "carbsGPer100g": 6.85,
+      "fatGPer100g": 51.85
+    },
+    {
+      "code": "F013",
+      "name": "Sweet potato, brown skin",
+      "group": "Roots and Tubers",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 456,
+      "proteinGPer100g": 1.33,
+      "carbsGPer100g": 24.25,
+      "fatGPer100g": 0.26
+    },
+    {
+      "code": "F014",
+      "name": "Sweet potato, pink skin",
+      "group": "Roots and Tubers",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 452,
+      "proteinGPer100g": 1.27,
+      "carbsGPer100g": 23.93,
+      "fatGPer100g": 0.33
+    },
+    {
+      "code": "C034",
+      "name": "Tamarind leaves, tender",
+      "group": "Green Leafy Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 299,
+      "proteinGPer100g": 5.84,
+      "carbsGPer100g": 10.04,
+      "fatGPer100g": 0.49
+    },
+    {
+      "code": "E064",
+      "name": "Tamarind, pulp",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1207,
+      "proteinGPer100g": 2.92,
+      "carbsGPer100g": 67.35,
+      "fatGPer100g": 0.15
+    },
+    {
+      "code": "F015",
+      "name": "Tapioca",
+      "group": "Roots and Tubers",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 334,
+      "proteinGPer100g": 1.03,
+      "carbsGPer100g": 17.81,
+      "fatGPer100g": 0.2
+    },
+    {
+      "code": "P081",
+      "name": "Tarlava",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 414,
+      "proteinGPer100g": 21.72,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 1.2
+    },
+    {
+      "code": "P082",
+      "name": "Tholam",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 432,
+      "proteinGPer100g": 20.78,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 2.13
+    },
+    {
+      "code": "S010",
+      "name": "Tiger prawns",
+      "group": "Fresh Water Fish and Shellfish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 284,
+      "proteinGPer100g": 14.24,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 0.66
+    },
+    {
+      "code": "Q007",
+      "name": "Tiger prawns, brown",
+      "group": "Marine Shellfish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 273,
+      "proteinGPer100g": 14.85,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 0.56
+    },
+    {
+      "code": "Q008",
+      "name": "Tiger Prawns, orange",
+      "group": "Marine Shellfish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 270,
+      "proteinGPer100g": 14.25,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 0.74
+    },
+    {
+      "code": "P083",
+      "name": "Tilapia",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 349,
+      "proteinGPer100g": 18.48,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 1.08
+    },
+    {
+      "code": "D073",
+      "name": "Tinda, tender",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 58,
+      "proteinGPer100g": 1.02,
+      "carbsGPer100g": 1.9,
+      "fatGPer100g": 0.17
+    },
+    {
+      "code": "K001",
+      "name": "Toddy",
+      "group": "Miscellaneous Foods",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 101,
+      "proteinGPer100g": 0.18,
+      "carbsGPer100g": 5.72,
+      "fatGPer100g": 0.03
+    },
+    {
+      "code": "D074",
+      "name": "Tomato, green",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 87,
+      "proteinGPer100g": 1.12,
+      "carbsGPer100g": 3.18,
+      "fatGPer100g": 0.27
+    },
+    {
+      "code": "D075",
+      "name": "Tomato, ripe, hybrid",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 79,
+      "proteinGPer100g": 0.76,
+      "carbsGPer100g": 3.2,
+      "fatGPer100g": 0.25
+    },
+    {
+      "code": "D076",
+      "name": "Tomato, ripe, local",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 82,
+      "proteinGPer100g": 0.9,
+      "carbsGPer100g": 2.71,
+      "fatGPer100g": 0.47
+    },
+    {
+      "code": "P084",
+      "name": "Tuna",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 470,
+      "proteinGPer100g": 24.5,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 1.44
+    },
+    {
+      "code": "P085",
+      "name": "Tuna, striped",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 403,
+      "proteinGPer100g": 21.28,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 1.12
+    },
+    {
+      "code": "N018",
+      "name": "Turkey, breast, with skin",
+      "group": "Poultry",
+      "tags": "nonveg",
+      "energyKjPer100g": 671,
+      "proteinGPer100g": 21.96,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 8.04
+    },
+    {
+      "code": "N016",
+      "name": "Turkey, leg, with skin",
+      "group": "Poultry",
+      "tags": "nonveg",
+      "energyKjPer100g": 647,
+      "proteinGPer100g": 20.3,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 8.15
+    },
+    {
+      "code": "N017",
+      "name": "Turkey, thigh, with skin",
+      "group": "Poultry",
+      "tags": "nonveg",
+      "energyKjPer100g": 581,
+      "proteinGPer100g": 20.46,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 6.31
+    },
+    {
+      "code": "N019",
+      "name": "Turkey, wing, with skin",
+      "group": "Poultry",
+      "tags": "nonveg",
+      "energyKjPer100g": 771,
+      "proteinGPer100g": 21.91,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 10.77
+    },
+    {
+      "code": "G033",
+      "name": "Turmeric powder",
+      "group": "Condiments and Spices",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1174,
+      "proteinGPer100g": 7.66,
+      "carbsGPer100g": 49.22,
+      "fatGPer100g": 5.03
+    },
+    {
+      "code": "P086",
+      "name": "Valava",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 410,
+      "proteinGPer100g": 21.8,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 1.06
+    },
+    {
+      "code": "T014",
+      "name": "Vanaspati",
+      "group": "Edible Oils and Fats",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 0,
+      "proteinGPer100g": 0,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 100
+    },
+    {
+      "code": "P087",
+      "name": "Vanjaram",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 570,
+      "proteinGPer100g": 22.28,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 5.18
+    },
+    {
+      "code": "A017",
+      "name": "Varagu",
+      "group": "Cereals and Millets",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1388,
+      "proteinGPer100g": 8.92,
+      "carbsGPer100g": 66.19,
+      "fatGPer100g": 2.55
+    },
+    {
+      "code": "P088",
+      "name": "Vela meen",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 537,
+      "proteinGPer100g": 22.16,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 4.34
+    },
+    {
+      "code": "P089",
+      "name": "Vora",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 422,
+      "proteinGPer100g": 20.14,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 2.14
+    },
+    {
+      "code": "H021",
+      "name": "Walnut",
+      "group": "Nuts and Oil Seeds",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 2809,
+      "proteinGPer100g": 14.92,
+      "carbsGPer100g": 10.14,
+      "fatGPer100g": 64.27
+    },
+    {
+      "code": "F016",
+      "name": "Water Chestnut",
+      "group": "Roots and Tubers",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 400,
+      "proteinGPer100g": 0.86,
+      "carbsGPer100g": 21.46,
+      "fatGPer100g": 0.37
+    },
+    {
+      "code": "E065",
+      "name": "Water melon, dark green (sugar baby)",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 85,
+      "proteinGPer100g": 0.6,
+      "carbsGPer100g": 3.86,
+      "fatGPer100g": 0.16
+    },
+    {
+      "code": "E066",
+      "name": "Water melon, pale green",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 70,
+      "proteinGPer100g": 0.59,
+      "carbsGPer100g": 3.02,
+      "fatGPer100g": 0.16
+    },
+    {
+      "code": "P090",
+      "name": "Whale shark",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 401,
+      "proteinGPer100g": 21.83,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 0.82
+    },
+    {
+      "code": "A019",
+      "name": "Wheat flour, atta",
+      "group": "Cereals and Millets",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1340,
+      "proteinGPer100g": 10.57,
+      "carbsGPer100g": 64.17,
+      "fatGPer100g": 1.53
+    },
+    {
+      "code": "A018",
+      "name": "Wheat flour, refined",
+      "group": "Cereals and Millets",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1472,
+      "proteinGPer100g": 10.36,
+      "carbsGPer100g": 74.27,
+      "fatGPer100g": 0.76
+    },
+    {
+      "code": "A021",
+      "name": "Wheat, bulgur",
+      "group": "Cereals and Millets",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1430,
+      "proteinGPer100g": 10.84,
+      "carbsGPer100g": 69.06,
+      "fatGPer100g": 1.45
+    },
+    {
+      "code": "A022",
+      "name": "Wheat, semolina",
+      "group": "Cereals and Millets",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1396,
+      "proteinGPer100g": 11.38,
+      "carbsGPer100g": 68.43,
+      "fatGPer100g": 0.74
+    },
+    {
+      "code": "A023",
+      "name": "Wheat, vermicelli",
+      "group": "Cereals and Millets",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1392,
+      "proteinGPer100g": 9.7,
+      "carbsGPer100g": 70.39,
+      "fatGPer100g": 0.45
+    },
+    {
+      "code": "A024",
+      "name": "Wheat, vermicelli, roasted",
+      "group": "Cereals and Millets",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1423,
+      "proteinGPer100g": 10.37,
+      "carbsGPer100g": 71.42,
+      "fatGPer100g": 0.49
+    },
+    {
+      "code": "A020",
+      "name": "Wheat, whole",
+      "group": "Cereals and Millets",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 1347,
+      "proteinGPer100g": 10.59,
+      "carbsGPer100g": 64.72,
+      "fatGPer100g": 1.47
+    },
+    {
+      "code": "E067",
+      "name": "Wood Apple",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 327,
+      "proteinGPer100g": 3.14,
+      "carbsGPer100g": 7.52,
+      "fatGPer100g": 3.62
+    },
+    {
+      "code": "P091",
+      "name": "Xiphinis",
+      "group": "Marine Fish",
+      "tags": "fishetarian nonveg",
+      "energyKjPer100g": 370,
+      "proteinGPer100g": 19.82,
+      "carbsGPer100g": 0,
+      "fatGPer100g": 0.88
+    },
+    {
+      "code": "F017",
+      "name": "Yam, elephant",
+      "group": "Roots and Tubers",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 353,
+      "proteinGPer100g": 2.56,
+      "carbsGPer100g": 17.46,
+      "fatGPer100g": 0.14
+    },
+    {
+      "code": "F018",
+      "name": "Yam, ordinary",
+      "group": "Roots and Tubers",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 349,
+      "proteinGPer100g": 2.18,
+      "carbsGPer100g": 17.65,
+      "fatGPer100g": 0.17
+    },
+    {
+      "code": "F019",
+      "name": "Yam, wild",
+      "group": "Roots and Tubers",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 430,
+      "proteinGPer100g": 3.07,
+      "carbsGPer100g": 20.95,
+      "fatGPer100g": 0.3
+    },
+    {
+      "code": "E068",
+      "name": "Zizyphus",
+      "group": "Fruits",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 204,
+      "proteinGPer100g": 1.34,
+      "carbsGPer100g": 9.4,
+      "fatGPer100g": 0.35
+    },
+    {
+      "code": "D077",
+      "name": "Zucchini, green",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 84,
+      "proteinGPer100g": 1.1,
+      "carbsGPer100g": 2.33,
+      "fatGPer100g": 0.51
+    },
+    {
+      "code": "D078",
+      "name": "Zucchini, yellow",
+      "group": "Other Vegetables",
+      "tags": "vegetarian eggetarian fishetarian veg",
+      "energyKjPer100g": 79,
+      "proteinGPer100g": 1.31,
+      "carbsGPer100g": 2.2,
+      "fatGPer100g": 0.44
+    }
+  ]
+}
